@@ -1,0 +1,501 @@
+Serial No,Food Item,Expiry Date,Quantity,Price,Supplier,Supplier City,Organization,Organization City,Supplier Coordinates,Organization Coordinates,Org. Food Item,Org. Required Quantity
+1,Salad,2024-12-26,12,92.9,"Sangha, Sani and Sarraf",Chandigarh,"Butala, Goswami and Sandal",Gurgaon,"(30.7333, 76.7794)","(28.4595, 77.0266)",Sandwich,65
+2,Tacos,2024-08-21,88,57.66,Bhatia-Ravi,Haridwar,"Butala, Goswami and Sandal",Faridabad,"(29.9457, 78.1642)","(28.4089, 77.3178)",Chips,36
+3,Instant Noodles,2024-07-11,68,30.5,Yogi LLC,Manali,Kunda-Thakkar,Chandigarh,"(32.2432, 77.1892)","(30.7333, 76.7794)",Cookies,90
+4,Energy Bars,2024-12-30,95,62.16,Yogi LLC,Chandigarh,"Bath, Bala and Bir",Manali,"(30.7333, 76.7794)","(32.2432, 77.1892)",Hot Dog,33
+5,Sandwich,2025-01-20,28,60.04,Bhatia-Ravi,Faridabad,Sachdev-Bora,Gurgaon,"(28.4089, 77.3178)","(28.4595, 77.0266)",Tacos,21
+6,Chips,2024-07-16,17,96.25,Dutta-Sood,Manali,Sachdev-Bora,Dehradun,"(32.2432, 77.1892)","(30.3165, 78.0322)",Energy Bars,26
+7,Cookies,2024-07-28,35,20.87,Yogi LLC,Ludhiana,"Butala, Goswami and Sandal",Gurgaon,"(30.901, 75.8573)","(28.4595, 77.0266)",Pickles,9
+8,Chips,2025-05-13,91,57.92,Yogi LLC,Amritsar,"Butala, Goswami and Sandal",Faridabad,"(31.634, 74.8723)","(28.4089, 77.3178)",Tacos,12
+9,Salad,2025-01-17,10,54.22,Yogi LLC,Gurgaon,"Bath, Bala and Bir",Chandigarh,"(28.4595, 77.0266)","(30.7333, 76.7794)",Salad,32
+10,Hot Dog,2024-08-04,19,33.87,Bhatia-Ravi,Chandigarh,Bala Inc,Manali,"(30.7333, 76.7794)","(32.2432, 77.1892)",Wraps,42
+11,Pasta,2024-08-31,11,13.04,"Thakur, Doshi and Saxena",Faridabad,"Bath, Bala and Bir",Ludhiana,"(28.4089, 77.3178)","(30.901, 75.8573)",Cookies,38
+12,Chips,2025-01-02,57,63.47,Bhatia-Ravi,Amritsar,Sachdev-Bora,Faridabad,"(31.634, 74.8723)","(28.4089, 77.3178)",Tacos,54
+13,Burgers,2025-03-26,21,69.61,Dutta-Sood,Dehradun,Bala Inc,Gurgaon,"(30.3165, 78.0322)","(28.4595, 77.0266)",Burgers,93
+14,Chocolate,2024-07-23,36,90.03,"Thakur, Doshi and Saxena",Chandigarh,Sachdev-Bora,Chandigarh,"(30.7333, 76.7794)","(30.7333, 76.7794)",Pizza,96
+15,Pasta,2025-05-03,55,84.56,Bhatia-Ravi,Dehradun,Kunda-Thakkar,Gurgaon,"(30.3165, 78.0322)","(28.4595, 77.0266)",Sushi,45
+16,Chocolate,2025-03-19,65,23.17,"Thakur, Doshi and Saxena",Amritsar,"Butala, Goswami and Sandal",Haridwar,"(31.634, 74.8723)","(29.9457, 78.1642)",Pickles,73
+17,Wraps,2024-12-20,26,41.29,Bhatia-Ravi,Dehradun,"Butala, Goswami and Sandal",Gurgaon,"(30.3165, 78.0322)","(28.4595, 77.0266)",Wraps,67
+18,Pizza,2024-07-08,40,65.79,Bhatia-Ravi,Manali,"Butala, Goswami and Sandal",Ludhiana,"(32.2432, 77.1892)","(30.901, 75.8573)",Tacos,64
+19,Tacos,2024-12-14,5,46.23,Bhatia-Ravi,Chandigarh,Sachdev-Bora,Ludhiana,"(30.7333, 76.7794)","(30.901, 75.8573)",Energy Bars,68
+20,Pizza,2024-07-01,5,75.62,Yogi LLC,Dehradun,"Butala, Goswami and Sandal",Dehradun,"(30.3165, 78.0322)","(30.3165, 78.0322)",Pasta,29
+21,Pickles,2024-09-21,99,49.29,Yogi LLC,Dehradun,"Butala, Goswami and Sandal",Dehradun,"(30.3165, 78.0322)","(30.3165, 78.0322)",Ready-to-Eat Meals,81
+22,Biscuits,2025-06-05,95,16.67,Dutta-Sood,Amritsar,"Bath, Bala and Bir",Amritsar,"(31.634, 74.8723)","(31.634, 74.8723)",Biscuits,15
+23,Instant Noodles,2025-02-07,43,50.75,"Sangha, Sani and Sarraf",Faridabad,"Bath, Bala and Bir",Delhi,"(28.4089, 77.3178)","(28.7041, 77.1025)",Tacos,80
+24,Sandwich,2024-08-09,100,55.05,"Thakur, Doshi and Saxena",Gurgaon,Kunda-Thakkar,Chandigarh,"(28.4595, 77.0266)","(30.7333, 76.7794)",Hot Dog,97
+25,Wraps,2024-06-17,78,14.67,Dutta-Sood,Haridwar,Bala Inc,Dehradun,"(29.9457, 78.1642)","(30.3165, 78.0322)",Cookies,77
+26,Sushi,2025-05-18,30,89.67,"Thakur, Doshi and Saxena",Amritsar,"Butala, Goswami and Sandal",Amritsar,"(31.634, 74.8723)","(31.634, 74.8723)",Pasta,26
+27,Cookies,2024-07-11,91,69.31,Bhatia-Ravi,Dehradun,"Butala, Goswami and Sandal",Gurgaon,"(30.3165, 78.0322)","(28.4595, 77.0266)",Ready-to-Eat Meals,16
+28,Cereal,2025-02-28,12,38.59,"Thakur, Doshi and Saxena",Haridwar,Bala Inc,Amritsar,"(29.9457, 78.1642)","(31.634, 74.8723)",Instant Noodles,21
+29,Pasta,2024-12-28,17,51.66,"Thakur, Doshi and Saxena",Amritsar,Bala Inc,Dehradun,"(31.634, 74.8723)","(30.3165, 78.0322)",Sauce,90
+30,Sauce,2024-07-09,51,38.57,Yogi LLC,Shimla,Sachdev-Bora,Shimla,"(31.1048, 77.1734)","(31.1048, 77.1734)",Burgers,44
+31,Sandwich,2024-09-11,93,71.86,Yogi LLC,Shimla,"Bath, Bala and Bir",Chandigarh,"(31.1048, 77.1734)","(30.7333, 76.7794)",Wraps,38
+32,Ready-to-Eat Meals,2024-09-14,86,28.05,"Sangha, Sani and Sarraf",Faridabad,Kunda-Thakkar,Delhi,"(28.4089, 77.3178)","(28.7041, 77.1025)",Ready-to-Eat Meals,35
+33,Sandwich,2024-12-28,83,68.7,"Thakur, Doshi and Saxena",Amritsar,Kunda-Thakkar,Faridabad,"(31.634, 74.8723)","(28.4089, 77.3178)",Sauce,7
+34,Ready-to-Eat Meals,2025-01-30,32,26.01,Bhatia-Ravi,Shimla,Sachdev-Bora,Delhi,"(31.1048, 77.1734)","(28.7041, 77.1025)",Hot Dog,60
+35,Sandwich,2024-06-07,63,50.72,"Thakur, Doshi and Saxena",Amritsar,"Butala, Goswami and Sandal",Ludhiana,"(31.634, 74.8723)","(30.901, 75.8573)",Ready-to-Eat Meals,29
+36,Instant Noodles,2025-05-18,21,73.08,Bhatia-Ravi,Faridabad,"Butala, Goswami and Sandal",Haridwar,"(28.4089, 77.3178)","(29.9457, 78.1642)",Burgers,25
+37,Sushi,2024-12-03,62,55.01,"Sangha, Sani and Sarraf",Ludhiana,Kunda-Thakkar,Manali,"(30.901, 75.8573)","(32.2432, 77.1892)",Biscuits,41
+38,Pasta,2024-08-12,59,55.13,"Thakur, Doshi and Saxena",Ludhiana,Sachdev-Bora,Faridabad,"(30.901, 75.8573)","(28.4089, 77.3178)",Energy Bars,83
+39,Canned Soup,2025-01-28,27,22.3,"Sangha, Sani and Sarraf",Manali,"Bath, Bala and Bir",Faridabad,"(32.2432, 77.1892)","(28.4089, 77.3178)",Ready-to-Eat Meals,59
+40,Cereal,2024-08-31,85,82.13,Dutta-Sood,Dehradun,Bala Inc,Gurgaon,"(30.3165, 78.0322)","(28.4595, 77.0266)",Wraps,59
+41,Biscuits,2024-10-30,32,17.62,"Sangha, Sani and Sarraf",Faridabad,"Bath, Bala and Bir",Delhi,"(28.4089, 77.3178)","(28.7041, 77.1025)",Pasta,60
+42,Sandwich,2024-07-18,34,56.22,Yogi LLC,Haridwar,Sachdev-Bora,Delhi,"(29.9457, 78.1642)","(28.7041, 77.1025)",Biscuits,86
+43,Canned Soup,2025-01-07,84,66.68,Bhatia-Ravi,Faridabad,"Butala, Goswami and Sandal",Ludhiana,"(28.4089, 77.3178)","(30.901, 75.8573)",Tacos,70
+44,Cookies,2024-07-03,14,12.9,Yogi LLC,Ludhiana,Bala Inc,Haridwar,"(30.901, 75.8573)","(29.9457, 78.1642)",Biscuits,76
+45,Sushi,2025-02-24,77,14.99,Dutta-Sood,Amritsar,Kunda-Thakkar,Faridabad,"(31.634, 74.8723)","(28.4089, 77.3178)",Cereal,11
+46,Tacos,2024-12-10,98,57.65,Dutta-Sood,Dehradun,Kunda-Thakkar,Haridwar,"(30.3165, 78.0322)","(29.9457, 78.1642)",Wraps,85
+47,Pickles,2024-09-11,92,84.62,"Sangha, Sani and Sarraf",Faridabad,Kunda-Thakkar,Manali,"(28.4089, 77.3178)","(32.2432, 77.1892)",Chocolate,74
+48,Burgers,2024-06-24,44,31.9,Dutta-Sood,Manali,Bala Inc,Ludhiana,"(32.2432, 77.1892)","(30.901, 75.8573)",Pasta,40
+49,Wraps,2024-09-28,40,28.17,"Sangha, Sani and Sarraf",Haridwar,Kunda-Thakkar,Faridabad,"(29.9457, 78.1642)","(28.4089, 77.3178)",Sandwich,23
+50,Instant Noodles,2024-09-10,97,78.78,"Sangha, Sani and Sarraf",Faridabad,Sachdev-Bora,Delhi,"(28.4089, 77.3178)","(28.7041, 77.1025)",Biscuits,15
+51,Hot Dog,2024-10-05,55,76.63,Yogi LLC,Delhi,"Bath, Bala and Bir",Delhi,"(28.7041, 77.1025)","(28.7041, 77.1025)",Instant Noodles,37
+52,Wraps,2025-03-27,59,41.73,Dutta-Sood,Faridabad,Sachdev-Bora,Dehradun,"(28.4089, 77.3178)","(30.3165, 78.0322)",Chocolate,7
+53,Cookies,2024-12-19,20,49.52,Bhatia-Ravi,Faridabad,Sachdev-Bora,Dehradun,"(28.4089, 77.3178)","(30.3165, 78.0322)",Canned Soup,4
+54,Chocolate,2025-05-23,9,97.33,Dutta-Sood,Shimla,"Butala, Goswami and Sandal",Chandigarh,"(31.1048, 77.1734)","(30.7333, 76.7794)",Biscuits,56
+55,Pizza,2024-09-20,76,82.75,Yogi LLC,Faridabad,Kunda-Thakkar,Delhi,"(28.4089, 77.3178)","(28.7041, 77.1025)",Cookies,19
+56,Chips,2025-03-02,87,78.27,Yogi LLC,Manali,"Butala, Goswami and Sandal",Delhi,"(32.2432, 77.1892)","(28.7041, 77.1025)",Pickles,14
+57,Pasta,2024-08-29,49,70.97,"Sangha, Sani and Sarraf",Shimla,"Butala, Goswami and Sandal",Gurgaon,"(31.1048, 77.1734)","(28.4595, 77.0266)",Chips,38
+58,Energy Bars,2024-06-08,69,34.72,Dutta-Sood,Chandigarh,"Butala, Goswami and Sandal",Haridwar,"(30.7333, 76.7794)","(29.9457, 78.1642)",Sushi,1
+59,Sandwich,2025-03-13,74,84.65,Yogi LLC,Shimla,"Butala, Goswami and Sandal",Shimla,"(31.1048, 77.1734)","(31.1048, 77.1734)",Pasta,7
+60,Cereal,2024-09-09,78,50.69,Bhatia-Ravi,Ludhiana,Sachdev-Bora,Shimla,"(30.901, 75.8573)","(31.1048, 77.1734)",Instant Noodles,26
+61,Wraps,2025-02-12,80,81.48,"Sangha, Sani and Sarraf",Amritsar,"Butala, Goswami and Sandal",Shimla,"(31.634, 74.8723)","(31.1048, 77.1734)",Cookies,19
+62,Hot Dog,2025-01-10,66,64.93,Dutta-Sood,Ludhiana,Sachdev-Bora,Ludhiana,"(30.901, 75.8573)","(30.901, 75.8573)",Chocolate,13
+63,Tacos,2024-12-24,51,93.94,"Sangha, Sani and Sarraf",Ludhiana,Kunda-Thakkar,Gurgaon,"(30.901, 75.8573)","(28.4595, 77.0266)",Cookies,36
+64,Salad,2025-06-04,73,74.63,Dutta-Sood,Amritsar,Kunda-Thakkar,Amritsar,"(31.634, 74.8723)","(31.634, 74.8723)",Hot Dog,76
+65,Biscuits,2024-08-25,72,98.4,"Thakur, Doshi and Saxena",Amritsar,Sachdev-Bora,Amritsar,"(31.634, 74.8723)","(31.634, 74.8723)",Canned Soup,80
+66,Cereal,2025-03-17,46,41.12,Yogi LLC,Faridabad,Bala Inc,Amritsar,"(28.4089, 77.3178)","(31.634, 74.8723)",Canned Soup,1
+67,Sauce,2025-05-26,63,56.26,"Thakur, Doshi and Saxena",Delhi,Bala Inc,Faridabad,"(28.7041, 77.1025)","(28.4089, 77.3178)",Chocolate,18
+68,Chips,2024-09-06,54,42.41,Bhatia-Ravi,Amritsar,"Butala, Goswami and Sandal",Faridabad,"(31.634, 74.8723)","(28.4089, 77.3178)",Burgers,84
+69,Hot Dog,2024-11-09,68,90.62,"Thakur, Doshi and Saxena",Faridabad,"Butala, Goswami and Sandal",Manali,"(28.4089, 77.3178)","(32.2432, 77.1892)",Ready-to-Eat Meals,34
+70,Cereal,2024-12-28,32,53.5,"Sangha, Sani and Sarraf",Delhi,"Butala, Goswami and Sandal",Faridabad,"(28.7041, 77.1025)","(28.4089, 77.3178)",Canned Soup,33
+71,Cookies,2024-11-04,98,98.85,"Sangha, Sani and Sarraf",Manali,"Bath, Bala and Bir",Dehradun,"(32.2432, 77.1892)","(30.3165, 78.0322)",Instant Noodles,50
+72,Salad,2025-05-02,26,58.9,Dutta-Sood,Faridabad,Kunda-Thakkar,Shimla,"(28.4089, 77.3178)","(31.1048, 77.1734)",Cereal,11
+73,Ready-to-Eat Meals,2025-03-06,93,95.97,Bhatia-Ravi,Ludhiana,Kunda-Thakkar,Amritsar,"(30.901, 75.8573)","(31.634, 74.8723)",Instant Noodles,83
+74,Canned Soup,2024-12-21,70,34.72,"Sangha, Sani and Sarraf",Ludhiana,Bala Inc,Manali,"(30.901, 75.8573)","(32.2432, 77.1892)",Pizza,24
+75,Salad,2024-12-17,56,45.05,Bhatia-Ravi,Amritsar,Kunda-Thakkar,Gurgaon,"(31.634, 74.8723)","(28.4595, 77.0266)",Pizza,39
+76,Sushi,2024-09-14,47,68.67,Yogi LLC,Dehradun,"Butala, Goswami and Sandal",Faridabad,"(30.3165, 78.0322)","(28.4089, 77.3178)",Cookies,51
+77,Burgers,2024-09-02,55,63.68,Yogi LLC,Shimla,Bala Inc,Ludhiana,"(31.1048, 77.1734)","(30.901, 75.8573)",Sushi,85
+78,Sandwich,2025-05-05,52,60.47,"Thakur, Doshi and Saxena",Shimla,Kunda-Thakkar,Haridwar,"(31.1048, 77.1734)","(29.9457, 78.1642)",Biscuits,1
+79,Hot Dog,2024-09-06,82,32.05,"Sangha, Sani and Sarraf",Chandigarh,Sachdev-Bora,Gurgaon,"(30.7333, 76.7794)","(28.4595, 77.0266)",Pickles,67
+80,Chips,2025-04-10,26,84.42,Yogi LLC,Haridwar,"Butala, Goswami and Sandal",Ludhiana,"(29.9457, 78.1642)","(30.901, 75.8573)",Sushi,87
+81,Pizza,2024-10-03,58,62.87,Yogi LLC,Shimla,Kunda-Thakkar,Manali,"(31.1048, 77.1734)","(32.2432, 77.1892)",Pasta,72
+82,Energy Bars,2024-06-19,52,71.68,Dutta-Sood,Chandigarh,Kunda-Thakkar,Faridabad,"(30.7333, 76.7794)","(28.4089, 77.3178)",Pasta,21
+83,Burgers,2025-02-23,41,43.59,Yogi LLC,Amritsar,"Bath, Bala and Bir",Shimla,"(31.634, 74.8723)","(31.1048, 77.1734)",Ready-to-Eat Meals,70
+84,Hot Dog,2024-06-14,86,32.24,"Thakur, Doshi and Saxena",Gurgaon,"Bath, Bala and Bir",Manali,"(28.4595, 77.0266)","(32.2432, 77.1892)",Hot Dog,77
+85,Instant Noodles,2025-04-19,93,79.07,"Thakur, Doshi and Saxena",Ludhiana,"Butala, Goswami and Sandal",Ludhiana,"(30.901, 75.8573)","(30.901, 75.8573)",Tacos,55
+86,Ready-to-Eat Meals,2025-05-29,69,99.91,Yogi LLC,Shimla,"Bath, Bala and Bir",Faridabad,"(31.1048, 77.1734)","(28.4089, 77.3178)",Sauce,84
+87,Salad,2024-08-25,94,23.77,Yogi LLC,Manali,"Bath, Bala and Bir",Faridabad,"(32.2432, 77.1892)","(28.4089, 77.3178)",Cookies,31
+88,Wraps,2025-05-14,27,69.26,"Sangha, Sani and Sarraf",Haridwar,Kunda-Thakkar,Delhi,"(29.9457, 78.1642)","(28.7041, 77.1025)",Energy Bars,26
+89,Ready-to-Eat Meals,2024-07-03,39,94.76,Dutta-Sood,Haridwar,Sachdev-Bora,Delhi,"(29.9457, 78.1642)","(28.7041, 77.1025)",Ready-to-Eat Meals,51
+90,Cookies,2024-12-16,32,37.53,"Thakur, Doshi and Saxena",Amritsar,Bala Inc,Faridabad,"(31.634, 74.8723)","(28.4089, 77.3178)",Cookies,56
+91,Instant Noodles,2025-02-01,28,50.87,Yogi LLC,Chandigarh,"Bath, Bala and Bir",Manali,"(30.7333, 76.7794)","(32.2432, 77.1892)",Cereal,38
+92,Burgers,2024-12-20,75,38.75,Dutta-Sood,Haridwar,"Butala, Goswami and Sandal",Shimla,"(29.9457, 78.1642)","(31.1048, 77.1734)",Chocolate,24
+93,Cookies,2025-04-06,82,61.81,Yogi LLC,Manali,"Butala, Goswami and Sandal",Amritsar,"(32.2432, 77.1892)","(31.634, 74.8723)",Cookies,87
+94,Biscuits,2024-12-15,47,38.88,Bhatia-Ravi,Amritsar,"Bath, Bala and Bir",Delhi,"(31.634, 74.8723)","(28.7041, 77.1025)",Cookies,92
+95,Cookies,2024-06-28,48,44.95,"Sangha, Sani and Sarraf",Ludhiana,Bala Inc,Faridabad,"(30.901, 75.8573)","(28.4089, 77.3178)",Cereal,52
+96,Salad,2025-03-11,23,74.13,Dutta-Sood,Dehradun,Sachdev-Bora,Shimla,"(30.3165, 78.0322)","(31.1048, 77.1734)",Biscuits,46
+97,Wraps,2025-04-07,33,38.15,Bhatia-Ravi,Dehradun,Kunda-Thakkar,Faridabad,"(30.3165, 78.0322)","(28.4089, 77.3178)",Pasta,90
+98,Tacos,2024-07-07,86,77.88,"Thakur, Doshi and Saxena",Ludhiana,"Butala, Goswami and Sandal",Dehradun,"(30.901, 75.8573)","(30.3165, 78.0322)",Burgers,18
+99,Biscuits,2025-05-13,24,93.32,Yogi LLC,Amritsar,"Bath, Bala and Bir",Gurgaon,"(31.634, 74.8723)","(28.4595, 77.0266)",Canned Soup,28
+100,Tacos,2025-06-04,56,11.26,"Thakur, Doshi and Saxena",Faridabad,Kunda-Thakkar,Amritsar,"(28.4089, 77.3178)","(31.634, 74.8723)",Sauce,44
+101,Pasta,2024-09-15,89,96.39,Dutta-Sood,Haridwar,Sachdev-Bora,Faridabad,"(29.9457, 78.1642)","(28.4089, 77.3178)",Cookies,55
+102,Chocolate,2024-11-18,72,52.7,"Sangha, Sani and Sarraf",Shimla,Sachdev-Bora,Chandigarh,"(31.1048, 77.1734)","(30.7333, 76.7794)",Pizza,26
+103,Energy Bars,2024-09-11,52,97.1,Bhatia-Ravi,Faridabad,Sachdev-Bora,Shimla,"(28.4089, 77.3178)","(31.1048, 77.1734)",Cereal,87
+104,Hot Dog,2025-04-26,44,66.46,Dutta-Sood,Manali,Bala Inc,Amritsar,"(32.2432, 77.1892)","(31.634, 74.8723)",Instant Noodles,14
+105,Sandwich,2025-05-23,72,80.48,"Sangha, Sani and Sarraf",Gurgaon,"Bath, Bala and Bir",Gurgaon,"(28.4595, 77.0266)","(28.4595, 77.0266)",Ready-to-Eat Meals,10
+106,Hot Dog,2025-01-02,58,69.49,"Sangha, Sani and Sarraf",Delhi,Sachdev-Bora,Amritsar,"(28.7041, 77.1025)","(31.634, 74.8723)",Pasta,30
+107,Sushi,2025-04-05,79,52.17,"Sangha, Sani and Sarraf",Manali,Kunda-Thakkar,Chandigarh,"(32.2432, 77.1892)","(30.7333, 76.7794)",Wraps,60
+108,Salad,2024-07-02,77,75.05,Dutta-Sood,Amritsar,Sachdev-Bora,Shimla,"(31.634, 74.8723)","(31.1048, 77.1734)",Chips,32
+109,Cookies,2025-04-26,97,47.9,Bhatia-Ravi,Delhi,Sachdev-Bora,Manali,"(28.7041, 77.1025)","(32.2432, 77.1892)",Sauce,88
+110,Pasta,2024-06-12,40,23.47,"Thakur, Doshi and Saxena",Chandigarh,Sachdev-Bora,Faridabad,"(30.7333, 76.7794)","(28.4089, 77.3178)",Energy Bars,40
+111,Canned Soup,2024-08-22,14,95.47,Bhatia-Ravi,Faridabad,"Butala, Goswami and Sandal",Haridwar,"(28.4089, 77.3178)","(29.9457, 78.1642)",Pickles,9
+112,Pickles,2024-11-17,85,34.92,Bhatia-Ravi,Manali,"Bath, Bala and Bir",Ludhiana,"(32.2432, 77.1892)","(30.901, 75.8573)",Biscuits,92
+113,Biscuits,2024-08-11,71,81.64,Dutta-Sood,Dehradun,Kunda-Thakkar,Faridabad,"(30.3165, 78.0322)","(28.4089, 77.3178)",Cereal,30
+114,Sauce,2025-01-26,58,21.33,Yogi LLC,Delhi,Bala Inc,Shimla,"(28.7041, 77.1025)","(31.1048, 77.1734)",Sandwich,27
+115,Sandwich,2024-12-28,61,74.94,"Sangha, Sani and Sarraf",Amritsar,Bala Inc,Amritsar,"(31.634, 74.8723)","(31.634, 74.8723)",Chocolate,68
+116,Chocolate,2024-08-02,56,92.81,Dutta-Sood,Amritsar,Kunda-Thakkar,Chandigarh,"(31.634, 74.8723)","(30.7333, 76.7794)",Sushi,54
+117,Hot Dog,2024-08-25,81,42.63,Dutta-Sood,Amritsar,"Bath, Bala and Bir",Manali,"(31.634, 74.8723)","(32.2432, 77.1892)",Chocolate,99
+118,Pickles,2025-01-11,6,90.47,Bhatia-Ravi,Faridabad,"Butala, Goswami and Sandal",Chandigarh,"(28.4089, 77.3178)","(30.7333, 76.7794)",Burgers,14
+119,Tacos,2025-03-06,85,35.56,"Thakur, Doshi and Saxena",Amritsar,"Butala, Goswami and Sandal",Gurgaon,"(31.634, 74.8723)","(28.4595, 77.0266)",Sandwich,88
+120,Pickles,2025-05-01,10,82.36,"Sangha, Sani and Sarraf",Faridabad,"Butala, Goswami and Sandal",Delhi,"(28.4089, 77.3178)","(28.7041, 77.1025)",Salad,71
+121,Sushi,2024-12-05,16,94.41,"Thakur, Doshi and Saxena",Amritsar,Sachdev-Bora,Chandigarh,"(31.634, 74.8723)","(30.7333, 76.7794)",Sandwich,80
+122,Sushi,2024-09-08,25,90.68,Yogi LLC,Gurgaon,Sachdev-Bora,Delhi,"(28.4595, 77.0266)","(28.7041, 77.1025)",Cookies,9
+123,Chocolate,2025-04-06,36,50.18,Yogi LLC,Manali,"Bath, Bala and Bir",Ludhiana,"(32.2432, 77.1892)","(30.901, 75.8573)",Chocolate,73
+124,Energy Bars,2025-02-15,75,99.46,Yogi LLC,Chandigarh,Kunda-Thakkar,Dehradun,"(30.7333, 76.7794)","(30.3165, 78.0322)",Salad,39
+125,Cookies,2024-09-30,65,82.65,"Thakur, Doshi and Saxena",Manali,"Bath, Bala and Bir",Ludhiana,"(32.2432, 77.1892)","(30.901, 75.8573)",Sauce,23
+126,Hot Dog,2025-05-28,67,70.94,Dutta-Sood,Gurgaon,"Butala, Goswami and Sandal",Gurgaon,"(28.4595, 77.0266)","(28.4595, 77.0266)",Salad,51
+127,Pizza,2024-10-04,79,96.38,Bhatia-Ravi,Amritsar,Bala Inc,Dehradun,"(31.634, 74.8723)","(30.3165, 78.0322)",Pickles,68
+128,Chocolate,2024-10-14,89,98.68,"Thakur, Doshi and Saxena",Gurgaon,Bala Inc,Gurgaon,"(28.4595, 77.0266)","(28.4595, 77.0266)",Burgers,90
+129,Pasta,2024-09-12,36,53.66,Dutta-Sood,Chandigarh,"Butala, Goswami and Sandal",Faridabad,"(30.7333, 76.7794)","(28.4089, 77.3178)",Wraps,12
+130,Energy Bars,2025-03-17,57,41.08,Bhatia-Ravi,Amritsar,Sachdev-Bora,Amritsar,"(31.634, 74.8723)","(31.634, 74.8723)",Salad,23
+131,Pizza,2025-02-25,15,79.65,Bhatia-Ravi,Ludhiana,Bala Inc,Dehradun,"(30.901, 75.8573)","(30.3165, 78.0322)",Tacos,19
+132,Sushi,2025-01-14,39,73.84,Dutta-Sood,Chandigarh,Kunda-Thakkar,Delhi,"(30.7333, 76.7794)","(28.7041, 77.1025)",Sauce,27
+133,Wraps,2025-02-16,5,61.01,Bhatia-Ravi,Ludhiana,Bala Inc,Manali,"(30.901, 75.8573)","(32.2432, 77.1892)",Burgers,59
+134,Biscuits,2024-06-22,22,25.43,"Sangha, Sani and Sarraf",Manali,"Butala, Goswami and Sandal",Gurgaon,"(32.2432, 77.1892)","(28.4595, 77.0266)",Pasta,36
+135,Chocolate,2025-01-18,20,67.52,Bhatia-Ravi,Manali,Kunda-Thakkar,Faridabad,"(32.2432, 77.1892)","(28.4089, 77.3178)",Pickles,5
+136,Tacos,2025-01-28,14,82.26,"Thakur, Doshi and Saxena",Amritsar,Bala Inc,Dehradun,"(31.634, 74.8723)","(30.3165, 78.0322)",Chocolate,37
+137,Sauce,2024-06-15,35,50.28,Dutta-Sood,Shimla,Bala Inc,Shimla,"(31.1048, 77.1734)","(31.1048, 77.1734)",Burgers,42
+138,Sandwich,2024-12-01,57,15.5,Dutta-Sood,Ludhiana,"Butala, Goswami and Sandal",Shimla,"(30.901, 75.8573)","(31.1048, 77.1734)",Instant Noodles,40
+139,Pickles,2025-01-15,63,80.91,"Thakur, Doshi and Saxena",Haridwar,Sachdev-Bora,Ludhiana,"(29.9457, 78.1642)","(30.901, 75.8573)",Canned Soup,23
+140,Chocolate,2024-12-23,41,25.98,"Thakur, Doshi and Saxena",Delhi,Sachdev-Bora,Shimla,"(28.7041, 77.1025)","(31.1048, 77.1734)",Ready-to-Eat Meals,41
+141,Energy Bars,2025-04-02,51,83.29,Dutta-Sood,Shimla,Bala Inc,Dehradun,"(31.1048, 77.1734)","(30.3165, 78.0322)",Burgers,91
+142,Chocolate,2025-05-18,68,54.83,Bhatia-Ravi,Faridabad,Bala Inc,Delhi,"(28.4089, 77.3178)","(28.7041, 77.1025)",Chocolate,42
+143,Sushi,2025-03-17,59,21.09,"Thakur, Doshi and Saxena",Manali,"Butala, Goswami and Sandal",Faridabad,"(32.2432, 77.1892)","(28.4089, 77.3178)",Pickles,24
+144,Tacos,2025-05-04,53,63.2,"Sangha, Sani and Sarraf",Gurgaon,Bala Inc,Ludhiana,"(28.4595, 77.0266)","(30.901, 75.8573)",Chocolate,86
+145,Hot Dog,2025-01-22,53,25.33,Bhatia-Ravi,Manali,Bala Inc,Dehradun,"(32.2432, 77.1892)","(30.3165, 78.0322)",Cereal,23
+146,Instant Noodles,2025-01-27,96,37.65,"Sangha, Sani and Sarraf",Shimla,Sachdev-Bora,Gurgaon,"(31.1048, 77.1734)","(28.4595, 77.0266)",Cereal,53
+147,Sauce,2024-08-09,64,92.88,Dutta-Sood,Delhi,Sachdev-Bora,Shimla,"(28.7041, 77.1025)","(31.1048, 77.1734)",Pizza,10
+148,Biscuits,2025-02-08,89,19.67,Dutta-Sood,Delhi,"Bath, Bala and Bir",Haridwar,"(28.7041, 77.1025)","(29.9457, 78.1642)",Pasta,37
+149,Salad,2024-07-08,56,15.29,"Thakur, Doshi and Saxena",Ludhiana,"Bath, Bala and Bir",Faridabad,"(30.901, 75.8573)","(28.4089, 77.3178)",Chocolate,82
+150,Chocolate,2024-06-24,44,81.32,Dutta-Sood,Manali,"Butala, Goswami and Sandal",Haridwar,"(32.2432, 77.1892)","(29.9457, 78.1642)",Cereal,51
+151,Wraps,2024-07-20,63,23.78,Dutta-Sood,Manali,"Butala, Goswami and Sandal",Dehradun,"(32.2432, 77.1892)","(30.3165, 78.0322)",Energy Bars,63
+152,Chips,2024-06-23,59,37.55,Bhatia-Ravi,Shimla,"Butala, Goswami and Sandal",Ludhiana,"(31.1048, 77.1734)","(30.901, 75.8573)",Pasta,94
+153,Pasta,2025-03-03,20,98.52,Yogi LLC,Amritsar,"Bath, Bala and Bir",Chandigarh,"(31.634, 74.8723)","(30.7333, 76.7794)",Cookies,75
+154,Pickles,2024-08-04,66,22.49,Yogi LLC,Delhi,Sachdev-Bora,Delhi,"(28.7041, 77.1025)","(28.7041, 77.1025)",Instant Noodles,35
+155,Sandwich,2025-03-20,19,57.9,Bhatia-Ravi,Shimla,Sachdev-Bora,Amritsar,"(31.1048, 77.1734)","(31.634, 74.8723)",Pasta,26
+156,Tacos,2025-04-20,96,55.74,"Thakur, Doshi and Saxena",Dehradun,Kunda-Thakkar,Haridwar,"(30.3165, 78.0322)","(29.9457, 78.1642)",Pasta,43
+157,Burgers,2024-11-03,3,16.01,"Sangha, Sani and Sarraf",Manali,Kunda-Thakkar,Faridabad,"(32.2432, 77.1892)","(28.4089, 77.3178)",Pizza,47
+158,Sushi,2024-07-08,68,56.76,Bhatia-Ravi,Chandigarh,"Butala, Goswami and Sandal",Chandigarh,"(30.7333, 76.7794)","(30.7333, 76.7794)",Ready-to-Eat Meals,61
+159,Sauce,2024-10-08,14,69.09,"Thakur, Doshi and Saxena",Dehradun,"Bath, Bala and Bir",Amritsar,"(30.3165, 78.0322)","(31.634, 74.8723)",Pickles,65
+160,Sauce,2024-10-21,41,39.03,"Sangha, Sani and Sarraf",Delhi,Kunda-Thakkar,Haridwar,"(28.7041, 77.1025)","(29.9457, 78.1642)",Sushi,79
+161,Chocolate,2025-05-14,21,98.13,Yogi LLC,Dehradun,Bala Inc,Faridabad,"(30.3165, 78.0322)","(28.4089, 77.3178)",Wraps,51
+162,Pasta,2024-11-12,65,24.38,Yogi LLC,Faridabad,Sachdev-Bora,Ludhiana,"(28.4089, 77.3178)","(30.901, 75.8573)",Salad,6
+163,Chocolate,2024-07-15,5,58.11,"Sangha, Sani and Sarraf",Gurgaon,Sachdev-Bora,Dehradun,"(28.4595, 77.0266)","(30.3165, 78.0322)",Hot Dog,38
+164,Chocolate,2024-07-10,9,19.52,"Sangha, Sani and Sarraf",Gurgaon,"Butala, Goswami and Sandal",Dehradun,"(28.4595, 77.0266)","(30.3165, 78.0322)",Sandwich,54
+165,Chips,2024-12-31,65,44.49,Bhatia-Ravi,Chandigarh,Bala Inc,Dehradun,"(30.7333, 76.7794)","(30.3165, 78.0322)",Cookies,5
+166,Sandwich,2024-12-31,51,22.11,Bhatia-Ravi,Delhi,"Bath, Bala and Bir",Amritsar,"(28.7041, 77.1025)","(31.634, 74.8723)",Pasta,15
+167,Hot Dog,2024-07-10,4,59.37,"Thakur, Doshi and Saxena",Delhi,Kunda-Thakkar,Haridwar,"(28.7041, 77.1025)","(29.9457, 78.1642)",Chips,91
+168,Cookies,2024-10-08,99,60.45,Yogi LLC,Chandigarh,Bala Inc,Delhi,"(30.7333, 76.7794)","(28.7041, 77.1025)",Wraps,75
+169,Biscuits,2024-06-29,78,83.41,Yogi LLC,Manali,Kunda-Thakkar,Haridwar,"(32.2432, 77.1892)","(29.9457, 78.1642)",Wraps,14
+170,Pasta,2024-08-18,27,20.63,Bhatia-Ravi,Haridwar,Sachdev-Bora,Faridabad,"(29.9457, 78.1642)","(28.4089, 77.3178)",Canned Soup,57
+171,Biscuits,2025-01-18,42,90.16,Yogi LLC,Gurgaon,Bala Inc,Dehradun,"(28.4595, 77.0266)","(30.3165, 78.0322)",Pickles,66
+172,Sandwich,2025-01-28,51,95.35,"Sangha, Sani and Sarraf",Amritsar,Kunda-Thakkar,Manali,"(31.634, 74.8723)","(32.2432, 77.1892)",Chocolate,29
+173,Cookies,2025-02-02,54,35.06,Bhatia-Ravi,Gurgaon,"Bath, Bala and Bir",Chandigarh,"(28.4595, 77.0266)","(30.7333, 76.7794)",Energy Bars,95
+174,Sauce,2024-10-28,50,28.84,Bhatia-Ravi,Chandigarh,Sachdev-Bora,Gurgaon,"(30.7333, 76.7794)","(28.4595, 77.0266)",Energy Bars,22
+175,Pasta,2025-05-24,57,13.79,Yogi LLC,Gurgaon,Sachdev-Bora,Delhi,"(28.4595, 77.0266)","(28.7041, 77.1025)",Pickles,71
+176,Sushi,2024-08-29,97,38.83,Dutta-Sood,Delhi,"Bath, Bala and Bir",Haridwar,"(28.7041, 77.1025)","(29.9457, 78.1642)",Sandwich,18
+177,Chocolate,2024-06-08,25,14.3,"Thakur, Doshi and Saxena",Ludhiana,Kunda-Thakkar,Haridwar,"(30.901, 75.8573)","(29.9457, 78.1642)",Burgers,82
+178,Chocolate,2025-04-14,24,31.9,"Thakur, Doshi and Saxena",Gurgaon,Kunda-Thakkar,Faridabad,"(28.4595, 77.0266)","(28.4089, 77.3178)",Pickles,55
+179,Salad,2025-03-18,35,46.51,Bhatia-Ravi,Delhi,"Bath, Bala and Bir",Amritsar,"(28.7041, 77.1025)","(31.634, 74.8723)",Salad,38
+180,Sauce,2024-09-26,24,49.67,"Sangha, Sani and Sarraf",Manali,"Butala, Goswami and Sandal",Manali,"(32.2432, 77.1892)","(32.2432, 77.1892)",Wraps,83
+181,Tacos,2024-06-06,11,47.54,Bhatia-Ravi,Ludhiana,"Bath, Bala and Bir",Dehradun,"(30.901, 75.8573)","(30.3165, 78.0322)",Energy Bars,61
+182,Salad,2025-04-25,75,30.75,"Thakur, Doshi and Saxena",Ludhiana,"Butala, Goswami and Sandal",Ludhiana,"(30.901, 75.8573)","(30.901, 75.8573)",Sushi,67
+183,Biscuits,2024-06-28,8,46.03,"Thakur, Doshi and Saxena",Manali,Bala Inc,Delhi,"(32.2432, 77.1892)","(28.7041, 77.1025)",Pickles,80
+184,Sushi,2025-01-19,15,83.2,Bhatia-Ravi,Faridabad,Sachdev-Bora,Delhi,"(28.4089, 77.3178)","(28.7041, 77.1025)",Pickles,72
+185,Pickles,2025-03-12,96,55.34,Bhatia-Ravi,Ludhiana,"Bath, Bala and Bir",Haridwar,"(30.901, 75.8573)","(29.9457, 78.1642)",Cereal,10
+186,Cookies,2025-01-05,21,82.51,"Sangha, Sani and Sarraf",Haridwar,"Bath, Bala and Bir",Manali,"(29.9457, 78.1642)","(32.2432, 77.1892)",Sandwich,60
+187,Ready-to-Eat Meals,2024-10-19,26,89.28,"Thakur, Doshi and Saxena",Manali,Bala Inc,Amritsar,"(32.2432, 77.1892)","(31.634, 74.8723)",Pizza,17
+188,Chips,2024-08-31,98,69.9,Yogi LLC,Delhi,Sachdev-Bora,Ludhiana,"(28.7041, 77.1025)","(30.901, 75.8573)",Sandwich,42
+189,Cereal,2025-02-10,62,63.03,Bhatia-Ravi,Manali,"Bath, Bala and Bir",Amritsar,"(32.2432, 77.1892)","(31.634, 74.8723)",Tacos,80
+190,Canned Soup,2024-06-23,82,77.44,Dutta-Sood,Gurgaon,"Butala, Goswami and Sandal",Shimla,"(28.4595, 77.0266)","(31.1048, 77.1734)",Tacos,26
+191,Salad,2024-09-27,62,11.85,Dutta-Sood,Amritsar,"Bath, Bala and Bir",Amritsar,"(31.634, 74.8723)","(31.634, 74.8723)",Sauce,15
+192,Canned Soup,2024-12-28,16,71.28,Bhatia-Ravi,Faridabad,Bala Inc,Dehradun,"(28.4089, 77.3178)","(30.3165, 78.0322)",Cookies,43
+193,Burgers,2025-03-20,70,42.27,"Sangha, Sani and Sarraf",Dehradun,"Bath, Bala and Bir",Amritsar,"(30.3165, 78.0322)","(31.634, 74.8723)",Sandwich,4
+194,Pasta,2025-02-11,32,62.34,Dutta-Sood,Haridwar,Bala Inc,Shimla,"(29.9457, 78.1642)","(31.1048, 77.1734)",Cookies,77
+195,Wraps,2024-11-20,15,41.44,Bhatia-Ravi,Dehradun,Kunda-Thakkar,Amritsar,"(30.3165, 78.0322)","(31.634, 74.8723)",Pizza,74
+196,Ready-to-Eat Meals,2024-08-16,52,14.93,Yogi LLC,Dehradun,"Bath, Bala and Bir",Amritsar,"(30.3165, 78.0322)","(31.634, 74.8723)",Pickles,33
+197,Energy Bars,2025-01-06,80,13.84,"Sangha, Sani and Sarraf",Shimla,"Bath, Bala and Bir",Chandigarh,"(31.1048, 77.1734)","(30.7333, 76.7794)",Ready-to-Eat Meals,71
+198,Chips,2025-03-07,41,14.23,"Thakur, Doshi and Saxena",Chandigarh,Kunda-Thakkar,Delhi,"(30.7333, 76.7794)","(28.7041, 77.1025)",Pasta,30
+199,Hot Dog,2025-04-05,45,11.83,Dutta-Sood,Faridabad,Sachdev-Bora,Dehradun,"(28.4089, 77.3178)","(30.3165, 78.0322)",Canned Soup,75
+200,Instant Noodles,2024-12-29,58,78.19,Dutta-Sood,Haridwar,Kunda-Thakkar,Dehradun,"(29.9457, 78.1642)","(30.3165, 78.0322)",Instant Noodles,43
+201,Wraps,2025-06-01,93,19.53,Dutta-Sood,Shimla,Sachdev-Bora,Chandigarh,"(31.1048, 77.1734)","(30.7333, 76.7794)",Sauce,81
+202,Canned Soup,2025-01-11,48,93.08,Dutta-Sood,Delhi,"Butala, Goswami and Sandal",Dehradun,"(28.7041, 77.1025)","(30.3165, 78.0322)",Burgers,23
+203,Cookies,2024-10-27,81,28.7,"Sangha, Sani and Sarraf",Shimla,"Butala, Goswami and Sandal",Faridabad,"(31.1048, 77.1734)","(28.4089, 77.3178)",Burgers,82
+204,Instant Noodles,2025-06-02,64,15.66,Dutta-Sood,Gurgaon,"Bath, Bala and Bir",Manali,"(28.4595, 77.0266)","(32.2432, 77.1892)",Sandwich,70
+205,Pizza,2025-02-23,26,95.4,Dutta-Sood,Manali,"Bath, Bala and Bir",Chandigarh,"(32.2432, 77.1892)","(30.7333, 76.7794)",Salad,100
+206,Canned Soup,2024-07-30,95,91.25,Dutta-Sood,Faridabad,"Bath, Bala and Bir",Manali,"(28.4089, 77.3178)","(32.2432, 77.1892)",Cereal,6
+207,Energy Bars,2024-12-08,56,88.56,"Sangha, Sani and Sarraf",Manali,Bala Inc,Dehradun,"(32.2432, 77.1892)","(30.3165, 78.0322)",Chips,42
+208,Hot Dog,2024-11-19,13,70.28,"Thakur, Doshi and Saxena",Faridabad,"Bath, Bala and Bir",Amritsar,"(28.4089, 77.3178)","(31.634, 74.8723)",Sandwich,71
+209,Burgers,2024-12-30,18,59.55,Yogi LLC,Dehradun,"Bath, Bala and Bir",Amritsar,"(30.3165, 78.0322)","(31.634, 74.8723)",Pasta,41
+210,Cereal,2025-04-26,8,18.03,"Thakur, Doshi and Saxena",Dehradun,Bala Inc,Gurgaon,"(30.3165, 78.0322)","(28.4595, 77.0266)",Tacos,58
+211,Pizza,2024-07-31,91,61.49,Yogi LLC,Ludhiana,Sachdev-Bora,Haridwar,"(30.901, 75.8573)","(29.9457, 78.1642)",Energy Bars,2
+212,Cookies,2024-09-13,20,95.87,"Thakur, Doshi and Saxena",Manali,"Butala, Goswami and Sandal",Haridwar,"(32.2432, 77.1892)","(29.9457, 78.1642)",Tacos,31
+213,Cookies,2024-09-15,21,28.13,"Thakur, Doshi and Saxena",Dehradun,"Bath, Bala and Bir",Haridwar,"(30.3165, 78.0322)","(29.9457, 78.1642)",Sauce,53
+214,Pasta,2025-04-03,18,78.46,Dutta-Sood,Chandigarh,Kunda-Thakkar,Faridabad,"(30.7333, 76.7794)","(28.4089, 77.3178)",Sushi,5
+215,Biscuits,2025-05-06,25,13.27,Bhatia-Ravi,Amritsar,Sachdev-Bora,Manali,"(31.634, 74.8723)","(32.2432, 77.1892)",Pickles,64
+216,Ready-to-Eat Meals,2025-04-22,81,72.81,Yogi LLC,Shimla,"Butala, Goswami and Sandal",Chandigarh,"(31.1048, 77.1734)","(30.7333, 76.7794)",Chocolate,53
+217,Salad,2024-08-08,98,54.83,Dutta-Sood,Delhi,"Butala, Goswami and Sandal",Shimla,"(28.7041, 77.1025)","(31.1048, 77.1734)",Chocolate,15
+218,Chocolate,2024-07-23,22,74.53,Yogi LLC,Haridwar,Kunda-Thakkar,Haridwar,"(29.9457, 78.1642)","(29.9457, 78.1642)",Biscuits,34
+219,Pickles,2025-02-04,32,15.36,Yogi LLC,Gurgaon,Kunda-Thakkar,Dehradun,"(28.4595, 77.0266)","(30.3165, 78.0322)",Pizza,72
+220,Chips,2025-03-30,56,54.01,Dutta-Sood,Amritsar,"Bath, Bala and Bir",Dehradun,"(31.634, 74.8723)","(30.3165, 78.0322)",Pizza,90
+221,Wraps,2024-07-29,38,57.66,Yogi LLC,Amritsar,Kunda-Thakkar,Faridabad,"(31.634, 74.8723)","(28.4089, 77.3178)",Pasta,63
+222,Salad,2024-09-17,50,78.45,"Thakur, Doshi and Saxena",Chandigarh,"Bath, Bala and Bir",Haridwar,"(30.7333, 76.7794)","(29.9457, 78.1642)",Pizza,94
+223,Energy Bars,2025-03-11,9,27.4,Bhatia-Ravi,Faridabad,Kunda-Thakkar,Haridwar,"(28.4089, 77.3178)","(29.9457, 78.1642)",Sandwich,52
+224,Burgers,2025-02-05,45,53.46,"Thakur, Doshi and Saxena",Dehradun,Sachdev-Bora,Manali,"(30.3165, 78.0322)","(32.2432, 77.1892)",Canned Soup,86
+225,Canned Soup,2024-12-30,72,58.26,Dutta-Sood,Chandigarh,"Bath, Bala and Bir",Delhi,"(30.7333, 76.7794)","(28.7041, 77.1025)",Biscuits,34
+226,Cereal,2024-06-19,50,21.05,Bhatia-Ravi,Ludhiana,Sachdev-Bora,Manali,"(30.901, 75.8573)","(32.2432, 77.1892)",Sushi,57
+227,Energy Bars,2025-02-18,93,99.23,"Sangha, Sani and Sarraf",Faridabad,"Bath, Bala and Bir",Dehradun,"(28.4089, 77.3178)","(30.3165, 78.0322)",Sandwich,64
+228,Sauce,2024-06-19,12,40.23,Dutta-Sood,Shimla,Kunda-Thakkar,Amritsar,"(31.1048, 77.1734)","(31.634, 74.8723)",Canned Soup,38
+229,Cereal,2024-10-23,39,77.47,Yogi LLC,Ludhiana,Kunda-Thakkar,Shimla,"(30.901, 75.8573)","(31.1048, 77.1734)",Energy Bars,18
+230,Sandwich,2025-02-26,67,98.19,Dutta-Sood,Faridabad,"Bath, Bala and Bir",Gurgaon,"(28.4089, 77.3178)","(28.4595, 77.0266)",Tacos,51
+231,Wraps,2024-06-08,98,23.91,Bhatia-Ravi,Chandigarh,Bala Inc,Shimla,"(30.7333, 76.7794)","(31.1048, 77.1734)",Sauce,100
+232,Sandwich,2024-08-14,19,83.75,Yogi LLC,Amritsar,Kunda-Thakkar,Delhi,"(31.634, 74.8723)","(28.7041, 77.1025)",Canned Soup,34
+233,Pizza,2024-10-11,10,14.4,Bhatia-Ravi,Dehradun,Kunda-Thakkar,Chandigarh,"(30.3165, 78.0322)","(30.7333, 76.7794)",Sauce,22
+234,Energy Bars,2025-05-27,21,60.68,"Sangha, Sani and Sarraf",Faridabad,Bala Inc,Dehradun,"(28.4089, 77.3178)","(30.3165, 78.0322)",Pickles,98
+235,Sauce,2025-02-22,54,62.5,Yogi LLC,Haridwar,Bala Inc,Delhi,"(29.9457, 78.1642)","(28.7041, 77.1025)",Canned Soup,9
+236,Pickles,2025-03-13,34,33.1,"Sangha, Sani and Sarraf",Amritsar,Kunda-Thakkar,Dehradun,"(31.634, 74.8723)","(30.3165, 78.0322)",Cereal,12
+237,Tacos,2024-09-09,67,23.14,"Thakur, Doshi and Saxena",Delhi,Sachdev-Bora,Chandigarh,"(28.7041, 77.1025)","(30.7333, 76.7794)",Tacos,13
+238,Energy Bars,2024-08-07,77,55.24,"Thakur, Doshi and Saxena",Manali,Bala Inc,Haridwar,"(32.2432, 77.1892)","(29.9457, 78.1642)",Energy Bars,15
+239,Instant Noodles,2024-08-30,19,48.72,"Sangha, Sani and Sarraf",Ludhiana,Kunda-Thakkar,Shimla,"(30.901, 75.8573)","(31.1048, 77.1734)",Salad,44
+240,Ready-to-Eat Meals,2024-08-07,2,24.57,"Thakur, Doshi and Saxena",Chandigarh,Sachdev-Bora,Manali,"(30.7333, 76.7794)","(32.2432, 77.1892)",Cereal,51
+241,Sushi,2024-11-20,34,58.26,"Thakur, Doshi and Saxena",Manali,Sachdev-Bora,Haridwar,"(32.2432, 77.1892)","(29.9457, 78.1642)",Salad,48
+242,Pasta,2024-11-01,95,46.11,Bhatia-Ravi,Faridabad,"Bath, Bala and Bir",Shimla,"(28.4089, 77.3178)","(31.1048, 77.1734)",Cereal,96
+243,Chips,2024-12-04,37,35.22,"Thakur, Doshi and Saxena",Haridwar,Sachdev-Bora,Shimla,"(29.9457, 78.1642)","(31.1048, 77.1734)",Canned Soup,83
+244,Instant Noodles,2024-11-29,46,71.84,Yogi LLC,Amritsar,Bala Inc,Dehradun,"(31.634, 74.8723)","(30.3165, 78.0322)",Biscuits,56
+245,Pizza,2024-08-07,6,24.45,Dutta-Sood,Gurgaon,Kunda-Thakkar,Gurgaon,"(28.4595, 77.0266)","(28.4595, 77.0266)",Wraps,86
+246,Pizza,2025-01-29,55,70.71,Dutta-Sood,Gurgaon,Bala Inc,Haridwar,"(28.4595, 77.0266)","(29.9457, 78.1642)",Burgers,13
+247,Sushi,2024-11-08,60,94.43,Dutta-Sood,Chandigarh,Bala Inc,Shimla,"(30.7333, 76.7794)","(31.1048, 77.1734)",Sauce,62
+248,Canned Soup,2024-08-31,52,23.05,Yogi LLC,Manali,"Bath, Bala and Bir",Shimla,"(32.2432, 77.1892)","(31.1048, 77.1734)",Cookies,19
+249,Wraps,2025-03-08,58,53.77,Bhatia-Ravi,Faridabad,"Butala, Goswami and Sandal",Shimla,"(28.4089, 77.3178)","(31.1048, 77.1734)",Tacos,49
+250,Sushi,2025-03-12,51,76.73,Bhatia-Ravi,Faridabad,Sachdev-Bora,Dehradun,"(28.4089, 77.3178)","(30.3165, 78.0322)",Instant Noodles,87
+251,Cereal,2024-07-05,7,40.19,Bhatia-Ravi,Faridabad,Kunda-Thakkar,Haridwar,"(28.4089, 77.3178)","(29.9457, 78.1642)",Hot Dog,63
+252,Cookies,2024-12-25,34,16.57,"Sangha, Sani and Sarraf",Dehradun,Bala Inc,Gurgaon,"(30.3165, 78.0322)","(28.4595, 77.0266)",Energy Bars,30
+253,Instant Noodles,2024-12-03,90,45.23,"Sangha, Sani and Sarraf",Gurgaon,"Butala, Goswami and Sandal",Manali,"(28.4595, 77.0266)","(32.2432, 77.1892)",Instant Noodles,10
+254,Pickles,2024-08-24,73,73.99,Dutta-Sood,Haridwar,Bala Inc,Gurgaon,"(29.9457, 78.1642)","(28.4595, 77.0266)",Tacos,78
+255,Pasta,2025-05-19,46,79.31,"Sangha, Sani and Sarraf",Manali,"Butala, Goswami and Sandal",Faridabad,"(32.2432, 77.1892)","(28.4089, 77.3178)",Chocolate,60
+256,Pizza,2024-09-01,70,38.28,Yogi LLC,Manali,Bala Inc,Amritsar,"(32.2432, 77.1892)","(31.634, 74.8723)",Pickles,11
+257,Cookies,2025-03-27,30,83.3,"Sangha, Sani and Sarraf",Amritsar,"Butala, Goswami and Sandal",Dehradun,"(31.634, 74.8723)","(30.3165, 78.0322)",Biscuits,88
+258,Ready-to-Eat Meals,2025-01-04,37,89.77,"Thakur, Doshi and Saxena",Haridwar,Bala Inc,Amritsar,"(29.9457, 78.1642)","(31.634, 74.8723)",Energy Bars,74
+259,Chocolate,2025-05-30,7,78.43,Bhatia-Ravi,Shimla,"Butala, Goswami and Sandal",Dehradun,"(31.1048, 77.1734)","(30.3165, 78.0322)",Chocolate,56
+260,Hot Dog,2025-03-07,39,91.5,Bhatia-Ravi,Dehradun,"Bath, Bala and Bir",Shimla,"(30.3165, 78.0322)","(31.1048, 77.1734)",Instant Noodles,15
+261,Tacos,2025-06-03,84,28.59,Yogi LLC,Gurgaon,Sachdev-Bora,Dehradun,"(28.4595, 77.0266)","(30.3165, 78.0322)",Sushi,65
+262,Tacos,2024-08-06,40,82.54,"Sangha, Sani and Sarraf",Haridwar,"Bath, Bala and Bir",Shimla,"(29.9457, 78.1642)","(31.1048, 77.1734)",Salad,1
+263,Sauce,2024-08-30,24,56.6,"Sangha, Sani and Sarraf",Delhi,Kunda-Thakkar,Haridwar,"(28.7041, 77.1025)","(29.9457, 78.1642)",Pickles,31
+264,Tacos,2024-09-06,24,69.81,"Thakur, Doshi and Saxena",Amritsar,"Butala, Goswami and Sandal",Dehradun,"(31.634, 74.8723)","(30.3165, 78.0322)",Salad,98
+265,Ready-to-Eat Meals,2025-01-26,96,11.09,"Thakur, Doshi and Saxena",Delhi,Kunda-Thakkar,Chandigarh,"(28.7041, 77.1025)","(30.7333, 76.7794)",Chips,16
+266,Chocolate,2025-03-04,88,51.34,"Sangha, Sani and Sarraf",Chandigarh,Kunda-Thakkar,Haridwar,"(30.7333, 76.7794)","(29.9457, 78.1642)",Pickles,46
+267,Canned Soup,2024-12-21,24,13.83,Dutta-Sood,Chandigarh,"Bath, Bala and Bir",Shimla,"(30.7333, 76.7794)","(31.1048, 77.1734)",Pizza,11
+268,Sushi,2024-08-12,82,76.33,Bhatia-Ravi,Manali,Sachdev-Bora,Amritsar,"(32.2432, 77.1892)","(31.634, 74.8723)",Cookies,57
+269,Sandwich,2024-08-22,83,39.86,Dutta-Sood,Faridabad,Bala Inc,Gurgaon,"(28.4089, 77.3178)","(28.4595, 77.0266)",Instant Noodles,13
+270,Canned Soup,2025-04-25,24,91.75,Dutta-Sood,Manali,Kunda-Thakkar,Chandigarh,"(32.2432, 77.1892)","(30.7333, 76.7794)",Burgers,49
+271,Pizza,2025-04-04,54,73.05,Dutta-Sood,Gurgaon,"Butala, Goswami and Sandal",Haridwar,"(28.4595, 77.0266)","(29.9457, 78.1642)",Instant Noodles,70
+272,Canned Soup,2024-07-01,81,91.5,"Sangha, Sani and Sarraf",Delhi,Sachdev-Bora,Chandigarh,"(28.7041, 77.1025)","(30.7333, 76.7794)",Instant Noodles,87
+273,Instant Noodles,2024-08-08,99,44.82,"Thakur, Doshi and Saxena",Delhi,Bala Inc,Manali,"(28.7041, 77.1025)","(32.2432, 77.1892)",Energy Bars,22
+274,Energy Bars,2024-12-24,8,89.71,"Thakur, Doshi and Saxena",Manali,"Butala, Goswami and Sandal",Faridabad,"(32.2432, 77.1892)","(28.4089, 77.3178)",Pizza,47
+275,Chocolate,2025-02-18,30,79.79,Dutta-Sood,Shimla,"Butala, Goswami and Sandal",Dehradun,"(31.1048, 77.1734)","(30.3165, 78.0322)",Ready-to-Eat Meals,7
+276,Salad,2024-11-08,77,78.1,Dutta-Sood,Gurgaon,"Butala, Goswami and Sandal",Delhi,"(28.4595, 77.0266)","(28.7041, 77.1025)",Cereal,22
+277,Salad,2024-12-02,26,79.9,Dutta-Sood,Delhi,Bala Inc,Chandigarh,"(28.7041, 77.1025)","(30.7333, 76.7794)",Pickles,23
+278,Instant Noodles,2025-02-25,53,17.08,Bhatia-Ravi,Faridabad,"Butala, Goswami and Sandal",Shimla,"(28.4089, 77.3178)","(31.1048, 77.1734)",Cookies,87
+279,Sauce,2024-08-28,77,50.85,Bhatia-Ravi,Ludhiana,"Bath, Bala and Bir",Faridabad,"(30.901, 75.8573)","(28.4089, 77.3178)",Chips,89
+280,Sushi,2025-05-07,84,59.9,Bhatia-Ravi,Delhi,Kunda-Thakkar,Dehradun,"(28.7041, 77.1025)","(30.3165, 78.0322)",Sandwich,39
+281,Energy Bars,2024-11-14,55,87.88,"Sangha, Sani and Sarraf",Haridwar,Sachdev-Bora,Delhi,"(29.9457, 78.1642)","(28.7041, 77.1025)",Sauce,63
+282,Pizza,2025-05-01,50,53.31,Dutta-Sood,Haridwar,Kunda-Thakkar,Shimla,"(29.9457, 78.1642)","(31.1048, 77.1734)",Burgers,86
+283,Pickles,2024-12-29,77,35.46,Yogi LLC,Amritsar,Sachdev-Bora,Ludhiana,"(31.634, 74.8723)","(30.901, 75.8573)",Wraps,71
+284,Tacos,2025-02-16,63,72.53,Dutta-Sood,Shimla,"Bath, Bala and Bir",Chandigarh,"(31.1048, 77.1734)","(30.7333, 76.7794)",Sandwich,19
+285,Biscuits,2025-01-21,93,74.0,Yogi LLC,Haridwar,"Bath, Bala and Bir",Haridwar,"(29.9457, 78.1642)","(29.9457, 78.1642)",Cereal,95
+286,Energy Bars,2025-03-03,96,45.57,"Thakur, Doshi and Saxena",Haridwar,Kunda-Thakkar,Dehradun,"(29.9457, 78.1642)","(30.3165, 78.0322)",Sushi,80
+287,Sauce,2024-06-23,33,70.16,"Sangha, Sani and Sarraf",Ludhiana,"Bath, Bala and Bir",Shimla,"(30.901, 75.8573)","(31.1048, 77.1734)",Sandwich,49
+288,Pasta,2024-12-13,17,72.06,Bhatia-Ravi,Shimla,"Butala, Goswami and Sandal",Chandigarh,"(31.1048, 77.1734)","(30.7333, 76.7794)",Pasta,78
+289,Ready-to-Eat Meals,2025-05-06,99,74.31,"Sangha, Sani and Sarraf",Gurgaon,"Butala, Goswami and Sandal",Manali,"(28.4595, 77.0266)","(32.2432, 77.1892)",Salad,15
+290,Sandwich,2024-07-15,51,29.73,Yogi LLC,Dehradun,"Butala, Goswami and Sandal",Chandigarh,"(30.3165, 78.0322)","(30.7333, 76.7794)",Biscuits,89
+291,Pizza,2025-05-06,98,56.04,Bhatia-Ravi,Chandigarh,Bala Inc,Shimla,"(30.7333, 76.7794)","(31.1048, 77.1734)",Sauce,64
+292,Sushi,2024-12-05,78,84.38,Dutta-Sood,Chandigarh,Kunda-Thakkar,Ludhiana,"(30.7333, 76.7794)","(30.901, 75.8573)",Hot Dog,16
+293,Canned Soup,2024-11-17,54,61.86,Bhatia-Ravi,Amritsar,Kunda-Thakkar,Delhi,"(31.634, 74.8723)","(28.7041, 77.1025)",Sauce,82
+294,Pickles,2024-12-06,73,27.56,"Sangha, Sani and Sarraf",Shimla,Bala Inc,Delhi,"(31.1048, 77.1734)","(28.7041, 77.1025)",Sandwich,39
+295,Salad,2024-10-18,63,88.47,"Thakur, Doshi and Saxena",Delhi,Kunda-Thakkar,Ludhiana,"(28.7041, 77.1025)","(30.901, 75.8573)",Tacos,77
+296,Sandwich,2025-04-01,32,66.27,Dutta-Sood,Gurgaon,Kunda-Thakkar,Delhi,"(28.4595, 77.0266)","(28.7041, 77.1025)",Sandwich,16
+297,Chocolate,2024-12-28,32,18.97,Dutta-Sood,Dehradun,Sachdev-Bora,Dehradun,"(30.3165, 78.0322)","(30.3165, 78.0322)",Canned Soup,34
+298,Pizza,2024-12-12,64,62.33,Bhatia-Ravi,Chandigarh,"Butala, Goswami and Sandal",Dehradun,"(30.7333, 76.7794)","(30.3165, 78.0322)",Tacos,82
+299,Biscuits,2025-02-20,68,12.62,Bhatia-Ravi,Delhi,Bala Inc,Gurgaon,"(28.7041, 77.1025)","(28.4595, 77.0266)",Tacos,42
+300,Sandwich,2025-02-05,53,86.54,Bhatia-Ravi,Haridwar,"Butala, Goswami and Sandal",Ludhiana,"(29.9457, 78.1642)","(30.901, 75.8573)",Burgers,16
+301,Pickles,2024-09-19,49,66.75,Dutta-Sood,Chandigarh,Bala Inc,Shimla,"(30.7333, 76.7794)","(31.1048, 77.1734)",Cookies,42
+302,Cereal,2024-07-18,64,23.9,"Thakur, Doshi and Saxena",Ludhiana,"Butala, Goswami and Sandal",Amritsar,"(30.901, 75.8573)","(31.634, 74.8723)",Tacos,31
+303,Biscuits,2024-11-25,49,20.82,"Sangha, Sani and Sarraf",Shimla,Kunda-Thakkar,Manali,"(31.1048, 77.1734)","(32.2432, 77.1892)",Cereal,68
+304,Hot Dog,2025-01-31,42,78.02,"Thakur, Doshi and Saxena",Shimla,Bala Inc,Delhi,"(31.1048, 77.1734)","(28.7041, 77.1025)",Chips,40
+305,Chips,2024-12-30,68,14.05,Dutta-Sood,Manali,"Butala, Goswami and Sandal",Dehradun,"(32.2432, 77.1892)","(30.3165, 78.0322)",Pizza,59
+306,Chips,2024-08-31,80,81.86,Dutta-Sood,Shimla,"Butala, Goswami and Sandal",Shimla,"(31.1048, 77.1734)","(31.1048, 77.1734)",Pasta,1
+307,Sandwich,2024-08-17,34,13.33,"Sangha, Sani and Sarraf",Ludhiana,"Butala, Goswami and Sandal",Gurgaon,"(30.901, 75.8573)","(28.4595, 77.0266)",Chips,4
+308,Hot Dog,2024-06-24,39,29.2,Yogi LLC,Chandigarh,Kunda-Thakkar,Faridabad,"(30.7333, 76.7794)","(28.4089, 77.3178)",Burgers,22
+309,Ready-to-Eat Meals,2024-06-30,76,29.92,Dutta-Sood,Gurgaon,"Bath, Bala and Bir",Manali,"(28.4595, 77.0266)","(32.2432, 77.1892)",Sauce,67
+310,Chips,2025-05-22,80,26.14,Dutta-Sood,Haridwar,Sachdev-Bora,Shimla,"(29.9457, 78.1642)","(31.1048, 77.1734)",Sandwich,40
+311,Wraps,2025-05-28,45,17.08,Bhatia-Ravi,Amritsar,Sachdev-Bora,Faridabad,"(31.634, 74.8723)","(28.4089, 77.3178)",Instant Noodles,77
+312,Cookies,2025-06-02,8,97.58,"Thakur, Doshi and Saxena",Shimla,"Butala, Goswami and Sandal",Ludhiana,"(31.1048, 77.1734)","(30.901, 75.8573)",Instant Noodles,81
+313,Burgers,2024-12-30,34,38.48,Yogi LLC,Dehradun,Kunda-Thakkar,Delhi,"(30.3165, 78.0322)","(28.7041, 77.1025)",Cookies,93
+314,Tacos,2024-09-25,30,54.52,Dutta-Sood,Amritsar,"Bath, Bala and Bir",Chandigarh,"(31.634, 74.8723)","(30.7333, 76.7794)",Sandwich,81
+315,Sandwich,2024-06-29,78,70.52,Bhatia-Ravi,Ludhiana,"Bath, Bala and Bir",Delhi,"(30.901, 75.8573)","(28.7041, 77.1025)",Pasta,95
+316,Canned Soup,2025-03-09,64,66.07,"Sangha, Sani and Sarraf",Gurgaon,Bala Inc,Haridwar,"(28.4595, 77.0266)","(29.9457, 78.1642)",Sushi,91
+317,Instant Noodles,2025-01-05,77,51.48,Dutta-Sood,Amritsar,"Bath, Bala and Bir",Ludhiana,"(31.634, 74.8723)","(30.901, 75.8573)",Pizza,97
+318,Salad,2025-03-04,55,70.7,Bhatia-Ravi,Ludhiana,"Bath, Bala and Bir",Shimla,"(30.901, 75.8573)","(31.1048, 77.1734)",Wraps,71
+319,Instant Noodles,2024-08-08,67,96.88,Bhatia-Ravi,Manali,"Bath, Bala and Bir",Ludhiana,"(32.2432, 77.1892)","(30.901, 75.8573)",Ready-to-Eat Meals,47
+320,Wraps,2025-05-03,77,70.35,"Sangha, Sani and Sarraf",Ludhiana,"Butala, Goswami and Sandal",Ludhiana,"(30.901, 75.8573)","(30.901, 75.8573)",Pizza,93
+321,Hot Dog,2024-09-08,85,72.73,Yogi LLC,Haridwar,"Bath, Bala and Bir",Gurgaon,"(29.9457, 78.1642)","(28.4595, 77.0266)",Canned Soup,52
+322,Sandwich,2024-07-04,9,70.4,"Sangha, Sani and Sarraf",Chandigarh,Sachdev-Bora,Gurgaon,"(30.7333, 76.7794)","(28.4595, 77.0266)",Wraps,64
+323,Burgers,2025-01-15,28,85.07,Bhatia-Ravi,Haridwar,Sachdev-Bora,Chandigarh,"(29.9457, 78.1642)","(30.7333, 76.7794)",Sandwich,85
+324,Sushi,2024-06-08,57,69.0,"Thakur, Doshi and Saxena",Dehradun,Sachdev-Bora,Dehradun,"(30.3165, 78.0322)","(30.3165, 78.0322)",Chips,89
+325,Cookies,2025-05-31,30,84.36,"Thakur, Doshi and Saxena",Chandigarh,"Butala, Goswami and Sandal",Manali,"(30.7333, 76.7794)","(32.2432, 77.1892)",Salad,78
+326,Cereal,2025-02-09,86,67.1,Bhatia-Ravi,Ludhiana,"Butala, Goswami and Sandal",Gurgaon,"(30.901, 75.8573)","(28.4595, 77.0266)",Energy Bars,27
+327,Ready-to-Eat Meals,2025-01-17,95,99.53,Dutta-Sood,Delhi,Kunda-Thakkar,Amritsar,"(28.7041, 77.1025)","(31.634, 74.8723)",Ready-to-Eat Meals,28
+328,Canned Soup,2024-10-22,57,38.9,Bhatia-Ravi,Amritsar,Kunda-Thakkar,Amritsar,"(31.634, 74.8723)","(31.634, 74.8723)",Sauce,76
+329,Hot Dog,2024-08-18,65,24.12,Bhatia-Ravi,Dehradun,Bala Inc,Shimla,"(30.3165, 78.0322)","(31.1048, 77.1734)",Energy Bars,30
+330,Pizza,2025-01-04,62,99.53,Yogi LLC,Ludhiana,Kunda-Thakkar,Shimla,"(30.901, 75.8573)","(31.1048, 77.1734)",Energy Bars,20
+331,Energy Bars,2024-08-12,95,24.0,Bhatia-Ravi,Shimla,"Butala, Goswami and Sandal",Shimla,"(31.1048, 77.1734)","(31.1048, 77.1734)",Sauce,40
+332,Sushi,2025-05-31,85,53.08,Yogi LLC,Shimla,"Butala, Goswami and Sandal",Gurgaon,"(31.1048, 77.1734)","(28.4595, 77.0266)",Cookies,75
+333,Ready-to-Eat Meals,2024-07-27,12,32.59,Yogi LLC,Gurgaon,Kunda-Thakkar,Ludhiana,"(28.4595, 77.0266)","(30.901, 75.8573)",Chips,31
+334,Pizza,2025-02-22,37,55.88,Yogi LLC,Manali,Sachdev-Bora,Haridwar,"(32.2432, 77.1892)","(29.9457, 78.1642)",Sauce,63
+335,Tacos,2025-04-23,6,16.58,"Sangha, Sani and Sarraf",Faridabad,Bala Inc,Chandigarh,"(28.4089, 77.3178)","(30.7333, 76.7794)",Ready-to-Eat Meals,62
+336,Wraps,2024-12-06,51,88.69,"Sangha, Sani and Sarraf",Ludhiana,"Butala, Goswami and Sandal",Faridabad,"(30.901, 75.8573)","(28.4089, 77.3178)",Chocolate,91
+337,Salad,2025-01-22,10,38.61,"Thakur, Doshi and Saxena",Faridabad,"Bath, Bala and Bir",Ludhiana,"(28.4089, 77.3178)","(30.901, 75.8573)",Canned Soup,42
+338,Instant Noodles,2025-01-18,70,54.98,"Sangha, Sani and Sarraf",Chandigarh,Kunda-Thakkar,Dehradun,"(30.7333, 76.7794)","(30.3165, 78.0322)",Sushi,92
+339,Wraps,2025-03-05,94,53.03,Dutta-Sood,Delhi,"Butala, Goswami and Sandal",Haridwar,"(28.7041, 77.1025)","(29.9457, 78.1642)",Tacos,54
+340,Energy Bars,2024-07-31,17,22.95,Dutta-Sood,Delhi,"Bath, Bala and Bir",Gurgaon,"(28.7041, 77.1025)","(28.4595, 77.0266)",Ready-to-Eat Meals,40
+341,Chips,2024-12-08,73,42.98,Bhatia-Ravi,Ludhiana,"Bath, Bala and Bir",Ludhiana,"(30.901, 75.8573)","(30.901, 75.8573)",Pickles,92
+342,Pasta,2025-03-19,38,46.94,"Sangha, Sani and Sarraf",Haridwar,Kunda-Thakkar,Gurgaon,"(29.9457, 78.1642)","(28.4595, 77.0266)",Sandwich,66
+343,Canned Soup,2025-02-10,41,75.61,Dutta-Sood,Shimla,Bala Inc,Manali,"(31.1048, 77.1734)","(32.2432, 77.1892)",Canned Soup,20
+344,Salad,2024-09-09,90,28.44,"Sangha, Sani and Sarraf",Amritsar,Kunda-Thakkar,Amritsar,"(31.634, 74.8723)","(31.634, 74.8723)",Biscuits,49
+345,Sandwich,2024-09-14,86,92.42,Yogi LLC,Delhi,Kunda-Thakkar,Faridabad,"(28.7041, 77.1025)","(28.4089, 77.3178)",Canned Soup,88
+346,Tacos,2024-07-11,65,24.27,"Thakur, Doshi and Saxena",Gurgaon,Kunda-Thakkar,Gurgaon,"(28.4595, 77.0266)","(28.4595, 77.0266)",Salad,47
+347,Chips,2025-04-01,39,65.86,Bhatia-Ravi,Ludhiana,"Butala, Goswami and Sandal",Ludhiana,"(30.901, 75.8573)","(30.901, 75.8573)",Sushi,95
+348,Canned Soup,2025-02-22,30,96.97,"Sangha, Sani and Sarraf",Haridwar,Bala Inc,Haridwar,"(29.9457, 78.1642)","(29.9457, 78.1642)",Pasta,6
+349,Pickles,2024-10-07,60,85.77,Dutta-Sood,Chandigarh,Kunda-Thakkar,Manali,"(30.7333, 76.7794)","(32.2432, 77.1892)",Tacos,12
+350,Biscuits,2025-03-20,66,50.17,Bhatia-Ravi,Amritsar,Sachdev-Bora,Faridabad,"(31.634, 74.8723)","(28.4089, 77.3178)",Cereal,97
+351,Pickles,2025-04-14,31,45.68,Dutta-Sood,Gurgaon,Bala Inc,Manali,"(28.4595, 77.0266)","(32.2432, 77.1892)",Chips,63
+352,Sauce,2024-07-11,3,22.98,Yogi LLC,Haridwar,Sachdev-Bora,Dehradun,"(29.9457, 78.1642)","(30.3165, 78.0322)",Energy Bars,11
+353,Sauce,2025-03-22,9,25.76,Yogi LLC,Dehradun,Kunda-Thakkar,Dehradun,"(30.3165, 78.0322)","(30.3165, 78.0322)",Chocolate,5
+354,Sandwich,2025-03-10,12,74.65,Dutta-Sood,Shimla,Kunda-Thakkar,Manali,"(31.1048, 77.1734)","(32.2432, 77.1892)",Instant Noodles,83
+355,Tacos,2025-03-26,14,79.89,Dutta-Sood,Delhi,"Bath, Bala and Bir",Manali,"(28.7041, 77.1025)","(32.2432, 77.1892)",Pickles,90
+356,Wraps,2025-01-26,41,78.06,Bhatia-Ravi,Amritsar,"Bath, Bala and Bir",Shimla,"(31.634, 74.8723)","(31.1048, 77.1734)",Sushi,8
+357,Sushi,2025-03-14,61,29.26,"Thakur, Doshi and Saxena",Haridwar,Kunda-Thakkar,Gurgaon,"(29.9457, 78.1642)","(28.4595, 77.0266)",Energy Bars,56
+358,Wraps,2025-03-09,54,65.53,Yogi LLC,Amritsar,"Butala, Goswami and Sandal",Gurgaon,"(31.634, 74.8723)","(28.4595, 77.0266)",Sushi,69
+359,Ready-to-Eat Meals,2024-12-12,9,68.08,Yogi LLC,Shimla,"Butala, Goswami and Sandal",Haridwar,"(31.1048, 77.1734)","(29.9457, 78.1642)",Chips,58
+360,Energy Bars,2024-12-28,58,80.85,"Thakur, Doshi and Saxena",Ludhiana,Bala Inc,Delhi,"(30.901, 75.8573)","(28.7041, 77.1025)",Sandwich,90
+361,Hot Dog,2025-05-18,100,69.34,"Thakur, Doshi and Saxena",Shimla,"Bath, Bala and Bir",Chandigarh,"(31.1048, 77.1734)","(30.7333, 76.7794)",Energy Bars,94
+362,Sauce,2024-06-20,32,73.8,"Thakur, Doshi and Saxena",Dehradun,"Butala, Goswami and Sandal",Gurgaon,"(30.3165, 78.0322)","(28.4595, 77.0266)",Salad,37
+363,Cookies,2024-09-19,16,33.69,Yogi LLC,Gurgaon,"Bath, Bala and Bir",Dehradun,"(28.4595, 77.0266)","(30.3165, 78.0322)",Canned Soup,19
+364,Wraps,2024-08-31,65,66.29,Yogi LLC,Ludhiana,"Bath, Bala and Bir",Haridwar,"(30.901, 75.8573)","(29.9457, 78.1642)",Sandwich,21
+365,Biscuits,2024-08-02,100,57.65,"Sangha, Sani and Sarraf",Chandigarh,Bala Inc,Ludhiana,"(30.7333, 76.7794)","(30.901, 75.8573)",Wraps,2
+366,Chips,2025-04-17,12,25.47,"Sangha, Sani and Sarraf",Ludhiana,Bala Inc,Ludhiana,"(30.901, 75.8573)","(30.901, 75.8573)",Burgers,34
+367,Canned Soup,2025-04-12,14,31.27,Yogi LLC,Haridwar,"Butala, Goswami and Sandal",Shimla,"(29.9457, 78.1642)","(31.1048, 77.1734)",Chocolate,91
+368,Tacos,2024-08-04,30,21.73,"Thakur, Doshi and Saxena",Dehradun,Bala Inc,Gurgaon,"(30.3165, 78.0322)","(28.4595, 77.0266)",Canned Soup,19
+369,Biscuits,2025-04-11,52,94.1,"Thakur, Doshi and Saxena",Delhi,"Butala, Goswami and Sandal",Shimla,"(28.7041, 77.1025)","(31.1048, 77.1734)",Pizza,94
+370,Hot Dog,2024-11-23,27,78.43,Dutta-Sood,Ludhiana,Kunda-Thakkar,Haridwar,"(30.901, 75.8573)","(29.9457, 78.1642)",Salad,41
+371,Instant Noodles,2025-01-11,77,52.19,"Thakur, Doshi and Saxena",Ludhiana,Kunda-Thakkar,Gurgaon,"(30.901, 75.8573)","(28.4595, 77.0266)",Wraps,94
+372,Salad,2025-06-05,89,28.17,Dutta-Sood,Dehradun,Kunda-Thakkar,Haridwar,"(30.3165, 78.0322)","(29.9457, 78.1642)",Hot Dog,29
+373,Sandwich,2024-07-30,92,49.17,Dutta-Sood,Faridabad,Kunda-Thakkar,Delhi,"(28.4089, 77.3178)","(28.7041, 77.1025)",Energy Bars,86
+374,Pickles,2025-01-23,17,37.15,"Thakur, Doshi and Saxena",Manali,Sachdev-Bora,Gurgaon,"(32.2432, 77.1892)","(28.4595, 77.0266)",Burgers,83
+375,Sandwich,2024-12-07,53,97.56,Bhatia-Ravi,Haridwar,Kunda-Thakkar,Delhi,"(29.9457, 78.1642)","(28.7041, 77.1025)",Canned Soup,23
+376,Ready-to-Eat Meals,2024-07-26,79,36.29,"Thakur, Doshi and Saxena",Haridwar,Bala Inc,Faridabad,"(29.9457, 78.1642)","(28.4089, 77.3178)",Burgers,94
+377,Instant Noodles,2025-05-01,84,21.22,Bhatia-Ravi,Delhi,Sachdev-Bora,Delhi,"(28.7041, 77.1025)","(28.7041, 77.1025)",Cookies,12
+378,Sauce,2025-02-08,58,49.53,Yogi LLC,Shimla,Kunda-Thakkar,Gurgaon,"(31.1048, 77.1734)","(28.4595, 77.0266)",Cereal,65
+379,Wraps,2025-05-29,54,23.99,Bhatia-Ravi,Gurgaon,Bala Inc,Delhi,"(28.4595, 77.0266)","(28.7041, 77.1025)",Sandwich,70
+380,Salad,2024-09-07,45,93.36,"Sangha, Sani and Sarraf",Haridwar,Bala Inc,Haridwar,"(29.9457, 78.1642)","(29.9457, 78.1642)",Cereal,99
+381,Pickles,2024-12-03,25,94.87,"Thakur, Doshi and Saxena",Gurgaon,Kunda-Thakkar,Faridabad,"(28.4595, 77.0266)","(28.4089, 77.3178)",Pasta,67
+382,Cereal,2024-11-18,42,71.91,"Thakur, Doshi and Saxena",Gurgaon,"Butala, Goswami and Sandal",Gurgaon,"(28.4595, 77.0266)","(28.4595, 77.0266)",Pizza,74
+383,Chips,2025-03-16,55,52.31,"Sangha, Sani and Sarraf",Amritsar,Sachdev-Bora,Dehradun,"(31.634, 74.8723)","(30.3165, 78.0322)",Salad,65
+384,Energy Bars,2024-11-30,10,44.4,Dutta-Sood,Ludhiana,Sachdev-Bora,Haridwar,"(30.901, 75.8573)","(29.9457, 78.1642)",Canned Soup,61
+385,Energy Bars,2024-12-04,68,34.23,Yogi LLC,Chandigarh,"Butala, Goswami and Sandal",Ludhiana,"(30.7333, 76.7794)","(30.901, 75.8573)",Cookies,56
+386,Burgers,2025-03-28,26,44.03,Dutta-Sood,Amritsar,Kunda-Thakkar,Shimla,"(31.634, 74.8723)","(31.1048, 77.1734)",Canned Soup,99
+387,Sushi,2025-03-21,89,96.85,"Sangha, Sani and Sarraf",Faridabad,Sachdev-Bora,Gurgaon,"(28.4089, 77.3178)","(28.4595, 77.0266)",Pickles,91
+388,Chips,2025-04-09,97,76.18,Dutta-Sood,Haridwar,Bala Inc,Amritsar,"(29.9457, 78.1642)","(31.634, 74.8723)",Cookies,54
+389,Burgers,2024-10-02,34,33.47,Dutta-Sood,Shimla,Sachdev-Bora,Haridwar,"(31.1048, 77.1734)","(29.9457, 78.1642)",Pizza,60
+390,Biscuits,2024-11-29,55,97.87,"Thakur, Doshi and Saxena",Dehradun,"Butala, Goswami and Sandal",Ludhiana,"(30.3165, 78.0322)","(30.901, 75.8573)",Ready-to-Eat Meals,100
+391,Sauce,2025-01-02,76,85.46,Dutta-Sood,Shimla,"Bath, Bala and Bir",Delhi,"(31.1048, 77.1734)","(28.7041, 77.1025)",Burgers,96
+392,Canned Soup,2024-08-17,60,97.95,"Sangha, Sani and Sarraf",Haridwar,"Butala, Goswami and Sandal",Amritsar,"(29.9457, 78.1642)","(31.634, 74.8723)",Burgers,45
+393,Sauce,2024-06-24,47,47.95,"Sangha, Sani and Sarraf",Faridabad,"Butala, Goswami and Sandal",Gurgaon,"(28.4089, 77.3178)","(28.4595, 77.0266)",Energy Bars,41
+394,Hot Dog,2025-04-19,8,58.21,"Sangha, Sani and Sarraf",Manali,"Butala, Goswami and Sandal",Gurgaon,"(32.2432, 77.1892)","(28.4595, 77.0266)",Instant Noodles,77
+395,Burgers,2024-12-15,44,96.56,Bhatia-Ravi,Shimla,"Butala, Goswami and Sandal",Ludhiana,"(31.1048, 77.1734)","(30.901, 75.8573)",Tacos,27
+396,Wraps,2024-09-30,3,67.79,Bhatia-Ravi,Gurgaon,Kunda-Thakkar,Amritsar,"(28.4595, 77.0266)","(31.634, 74.8723)",Burgers,54
+397,Tacos,2024-12-11,49,94.3,"Sangha, Sani and Sarraf",Amritsar,Bala Inc,Ludhiana,"(31.634, 74.8723)","(30.901, 75.8573)",Sauce,73
+398,Sandwich,2025-03-19,31,10.58,Yogi LLC,Delhi,Sachdev-Bora,Gurgaon,"(28.7041, 77.1025)","(28.4595, 77.0266)",Pickles,79
+399,Chocolate,2024-11-18,76,59.5,Bhatia-Ravi,Ludhiana,Bala Inc,Shimla,"(30.901, 75.8573)","(31.1048, 77.1734)",Biscuits,25
+400,Biscuits,2025-03-27,60,17.31,Dutta-Sood,Amritsar,Sachdev-Bora,Shimla,"(31.634, 74.8723)","(31.1048, 77.1734)",Hot Dog,34
+401,Wraps,2024-12-22,29,92.64,"Thakur, Doshi and Saxena",Delhi,"Butala, Goswami and Sandal",Amritsar,"(28.7041, 77.1025)","(31.634, 74.8723)",Canned Soup,56
+402,Chips,2024-10-03,47,59.17,Yogi LLC,Haridwar,Sachdev-Bora,Manali,"(29.9457, 78.1642)","(32.2432, 77.1892)",Sauce,15
+403,Tacos,2025-02-11,57,75.6,Dutta-Sood,Ludhiana,Kunda-Thakkar,Haridwar,"(30.901, 75.8573)","(29.9457, 78.1642)",Salad,68
+404,Pasta,2024-10-11,55,64.9,Yogi LLC,Amritsar,"Butala, Goswami and Sandal",Dehradun,"(31.634, 74.8723)","(30.3165, 78.0322)",Sandwich,56
+405,Hot Dog,2025-02-17,3,78.03,Bhatia-Ravi,Amritsar,Sachdev-Bora,Dehradun,"(31.634, 74.8723)","(30.3165, 78.0322)",Pickles,3
+406,Chocolate,2024-08-17,90,45.53,"Sangha, Sani and Sarraf",Dehradun,"Butala, Goswami and Sandal",Gurgaon,"(30.3165, 78.0322)","(28.4595, 77.0266)",Cereal,11
+407,Hot Dog,2025-02-18,64,36.37,"Thakur, Doshi and Saxena",Haridwar,"Bath, Bala and Bir",Shimla,"(29.9457, 78.1642)","(31.1048, 77.1734)",Wraps,75
+408,Ready-to-Eat Meals,2025-02-13,68,76.75,Bhatia-Ravi,Amritsar,"Bath, Bala and Bir",Shimla,"(31.634, 74.8723)","(31.1048, 77.1734)",Pizza,74
+409,Sandwich,2024-12-07,72,96.87,"Sangha, Sani and Sarraf",Dehradun,Sachdev-Bora,Dehradun,"(30.3165, 78.0322)","(30.3165, 78.0322)",Hot Dog,11
+410,Pickles,2024-11-02,42,40.55,"Thakur, Doshi and Saxena",Manali,"Butala, Goswami and Sandal",Shimla,"(32.2432, 77.1892)","(31.1048, 77.1734)",Cereal,58
+411,Cereal,2024-07-06,8,57.02,Yogi LLC,Delhi,Kunda-Thakkar,Faridabad,"(28.7041, 77.1025)","(28.4089, 77.3178)",Cookies,1
+412,Chocolate,2024-09-21,71,36.53,Yogi LLC,Gurgaon,Sachdev-Bora,Amritsar,"(28.4595, 77.0266)","(31.634, 74.8723)",Pasta,77
+413,Burgers,2024-11-16,75,73.52,Yogi LLC,Chandigarh,"Bath, Bala and Bir",Gurgaon,"(30.7333, 76.7794)","(28.4595, 77.0266)",Chips,59
+414,Sushi,2025-03-18,99,90.84,"Sangha, Sani and Sarraf",Manali,"Butala, Goswami and Sandal",Haridwar,"(32.2432, 77.1892)","(29.9457, 78.1642)",Instant Noodles,67
+415,Salad,2024-11-02,45,73.4,"Sangha, Sani and Sarraf",Amritsar,Sachdev-Bora,Manali,"(31.634, 74.8723)","(32.2432, 77.1892)",Energy Bars,88
+416,Pickles,2024-07-19,14,49.24,"Thakur, Doshi and Saxena",Faridabad,Kunda-Thakkar,Chandigarh,"(28.4089, 77.3178)","(30.7333, 76.7794)",Canned Soup,57
+417,Cookies,2025-02-15,89,45.54,"Sangha, Sani and Sarraf",Haridwar,Bala Inc,Gurgaon,"(29.9457, 78.1642)","(28.4595, 77.0266)",Hot Dog,27
+418,Tacos,2025-01-01,12,22.94,Yogi LLC,Haridwar,Sachdev-Bora,Shimla,"(29.9457, 78.1642)","(31.1048, 77.1734)",Cookies,41
+419,Sushi,2025-03-22,3,41.34,"Thakur, Doshi and Saxena",Ludhiana,Sachdev-Bora,Shimla,"(30.901, 75.8573)","(31.1048, 77.1734)",Instant Noodles,92
+420,Energy Bars,2025-01-03,28,44.39,Yogi LLC,Ludhiana,Kunda-Thakkar,Ludhiana,"(30.901, 75.8573)","(30.901, 75.8573)",Burgers,92
+421,Ready-to-Eat Meals,2025-02-13,74,20.49,Yogi LLC,Shimla,Bala Inc,Haridwar,"(31.1048, 77.1734)","(29.9457, 78.1642)",Salad,60
+422,Salad,2025-03-17,80,48.39,Dutta-Sood,Shimla,Kunda-Thakkar,Shimla,"(31.1048, 77.1734)","(31.1048, 77.1734)",Tacos,26
+423,Instant Noodles,2024-12-05,84,19.25,"Sangha, Sani and Sarraf",Gurgaon,Bala Inc,Dehradun,"(28.4595, 77.0266)","(30.3165, 78.0322)",Burgers,46
+424,Pickles,2025-05-01,12,11.09,"Sangha, Sani and Sarraf",Dehradun,Bala Inc,Delhi,"(30.3165, 78.0322)","(28.7041, 77.1025)",Cereal,24
+425,Pickles,2024-06-28,46,67.39,"Thakur, Doshi and Saxena",Manali,"Bath, Bala and Bir",Faridabad,"(32.2432, 77.1892)","(28.4089, 77.3178)",Hot Dog,20
+426,Pickles,2024-12-12,18,17.83,"Thakur, Doshi and Saxena",Manali,"Butala, Goswami and Sandal",Manali,"(32.2432, 77.1892)","(32.2432, 77.1892)",Instant Noodles,73
+427,Canned Soup,2024-07-01,69,18.25,Dutta-Sood,Gurgaon,Sachdev-Bora,Chandigarh,"(28.4595, 77.0266)","(30.7333, 76.7794)",Pasta,89
+428,Cookies,2024-10-12,48,34.23,Yogi LLC,Manali,"Bath, Bala and Bir",Chandigarh,"(32.2432, 77.1892)","(30.7333, 76.7794)",Chips,30
+429,Sushi,2024-08-08,27,40.33,Dutta-Sood,Dehradun,Bala Inc,Haridwar,"(30.3165, 78.0322)","(29.9457, 78.1642)",Instant Noodles,58
+430,Sauce,2024-07-12,82,60.07,"Sangha, Sani and Sarraf",Ludhiana,"Bath, Bala and Bir",Gurgaon,"(30.901, 75.8573)","(28.4595, 77.0266)",Energy Bars,64
+431,Energy Bars,2025-04-11,30,17.08,"Sangha, Sani and Sarraf",Gurgaon,"Bath, Bala and Bir",Haridwar,"(28.4595, 77.0266)","(29.9457, 78.1642)",Biscuits,66
+432,Hot Dog,2024-11-02,32,45.24,"Sangha, Sani and Sarraf",Haridwar,Sachdev-Bora,Haridwar,"(29.9457, 78.1642)","(29.9457, 78.1642)",Hot Dog,10
+433,Burgers,2024-07-20,57,55.69,Dutta-Sood,Ludhiana,"Butala, Goswami and Sandal",Ludhiana,"(30.901, 75.8573)","(30.901, 75.8573)",Sandwich,77
+434,Wraps,2025-03-01,38,84.65,Bhatia-Ravi,Gurgaon,"Bath, Bala and Bir",Delhi,"(28.4595, 77.0266)","(28.7041, 77.1025)",Biscuits,72
+435,Biscuits,2024-08-16,79,13.04,Dutta-Sood,Gurgaon,Kunda-Thakkar,Ludhiana,"(28.4595, 77.0266)","(30.901, 75.8573)",Tacos,27
+436,Ready-to-Eat Meals,2024-11-04,19,94.47,Bhatia-Ravi,Gurgaon,Kunda-Thakkar,Manali,"(28.4595, 77.0266)","(32.2432, 77.1892)",Energy Bars,21
+437,Canned Soup,2025-06-02,47,77.86,"Thakur, Doshi and Saxena",Shimla,"Butala, Goswami and Sandal",Ludhiana,"(31.1048, 77.1734)","(30.901, 75.8573)",Energy Bars,26
+438,Instant Noodles,2025-03-10,48,76.81,"Sangha, Sani and Sarraf",Chandigarh,"Butala, Goswami and Sandal",Haridwar,"(30.7333, 76.7794)","(29.9457, 78.1642)",Cookies,45
+439,Sandwich,2024-07-21,44,83.3,Yogi LLC,Delhi,Kunda-Thakkar,Dehradun,"(28.7041, 77.1025)","(30.3165, 78.0322)",Instant Noodles,94
+440,Cereal,2025-03-28,72,13.01,Dutta-Sood,Amritsar,Sachdev-Bora,Amritsar,"(31.634, 74.8723)","(31.634, 74.8723)",Ready-to-Eat Meals,100
+441,Pizza,2024-09-27,17,89.77,"Sangha, Sani and Sarraf",Amritsar,Sachdev-Bora,Ludhiana,"(31.634, 74.8723)","(30.901, 75.8573)",Pasta,88
+442,Energy Bars,2025-04-05,18,78.76,Bhatia-Ravi,Haridwar,"Bath, Bala and Bir",Faridabad,"(29.9457, 78.1642)","(28.4089, 77.3178)",Pizza,11
+443,Burgers,2025-05-01,43,16.42,Dutta-Sood,Delhi,Bala Inc,Faridabad,"(28.7041, 77.1025)","(28.4089, 77.3178)",Pasta,55
+444,Pickles,2024-07-17,26,59.63,Yogi LLC,Faridabad,Bala Inc,Amritsar,"(28.4089, 77.3178)","(31.634, 74.8723)",Sushi,25
+445,Instant Noodles,2025-01-08,25,36.64,Yogi LLC,Shimla,Sachdev-Bora,Shimla,"(31.1048, 77.1734)","(31.1048, 77.1734)",Energy Bars,38
+446,Burgers,2024-09-15,76,86.9,Yogi LLC,Faridabad,"Butala, Goswami and Sandal",Haridwar,"(28.4089, 77.3178)","(29.9457, 78.1642)",Canned Soup,87
+447,Wraps,2024-12-28,57,98.02,Dutta-Sood,Amritsar,"Butala, Goswami and Sandal",Shimla,"(31.634, 74.8723)","(31.1048, 77.1734)",Tacos,7
+448,Cereal,2024-07-13,85,39.91,"Thakur, Doshi and Saxena",Delhi,"Butala, Goswami and Sandal",Gurgaon,"(28.7041, 77.1025)","(28.4595, 77.0266)",Cereal,5
+449,Wraps,2025-05-27,60,91.56,"Sangha, Sani and Sarraf",Ludhiana,Bala Inc,Manali,"(30.901, 75.8573)","(32.2432, 77.1892)",Chocolate,14
+450,Sauce,2025-06-02,33,18.97,"Sangha, Sani and Sarraf",Chandigarh,"Bath, Bala and Bir",Ludhiana,"(30.7333, 76.7794)","(30.901, 75.8573)",Salad,3
+451,Pizza,2024-07-05,68,33.68,Bhatia-Ravi,Amritsar,Sachdev-Bora,Faridabad,"(31.634, 74.8723)","(28.4089, 77.3178)",Biscuits,84
+452,Ready-to-Eat Meals,2024-12-07,44,31.77,"Thakur, Doshi and Saxena",Chandigarh,"Butala, Goswami and Sandal",Gurgaon,"(30.7333, 76.7794)","(28.4595, 77.0266)",Sandwich,87
+453,Pickles,2025-03-21,31,72.0,"Thakur, Doshi and Saxena",Delhi,Bala Inc,Manali,"(28.7041, 77.1025)","(32.2432, 77.1892)",Sushi,63
+454,Wraps,2025-01-23,18,78.03,Dutta-Sood,Shimla,Sachdev-Bora,Faridabad,"(31.1048, 77.1734)","(28.4089, 77.3178)",Cookies,70
+455,Ready-to-Eat Meals,2024-06-19,53,59.2,Yogi LLC,Gurgaon,"Bath, Bala and Bir",Amritsar,"(28.4595, 77.0266)","(31.634, 74.8723)",Hot Dog,42
+456,Sushi,2024-12-03,42,37.0,"Sangha, Sani and Sarraf",Haridwar,Bala Inc,Gurgaon,"(29.9457, 78.1642)","(28.4595, 77.0266)",Cookies,38
+457,Chocolate,2024-11-06,79,43.1,Bhatia-Ravi,Manali,"Bath, Bala and Bir",Manali,"(32.2432, 77.1892)","(32.2432, 77.1892)",Pickles,30
+458,Sauce,2024-12-24,58,74.86,"Sangha, Sani and Sarraf",Faridabad,"Bath, Bala and Bir",Manali,"(28.4089, 77.3178)","(32.2432, 77.1892)",Ready-to-Eat Meals,87
+459,Chips,2024-12-04,4,11.1,Dutta-Sood,Delhi,Sachdev-Bora,Delhi,"(28.7041, 77.1025)","(28.7041, 77.1025)",Sushi,50
+460,Pizza,2025-05-09,41,61.38,Yogi LLC,Chandigarh,Sachdev-Bora,Chandigarh,"(30.7333, 76.7794)","(30.7333, 76.7794)",Pickles,68
+461,Cookies,2024-07-09,64,41.8,Dutta-Sood,Delhi,Kunda-Thakkar,Shimla,"(28.7041, 77.1025)","(31.1048, 77.1734)",Instant Noodles,6
+462,Sushi,2024-12-27,69,12.52,Dutta-Sood,Chandigarh,Bala Inc,Delhi,"(30.7333, 76.7794)","(28.7041, 77.1025)",Canned Soup,75
+463,Pasta,2024-08-27,69,52.17,Yogi LLC,Gurgaon,Sachdev-Bora,Ludhiana,"(28.4595, 77.0266)","(30.901, 75.8573)",Cookies,24
+464,Instant Noodles,2025-05-31,12,97.49,Yogi LLC,Amritsar,Kunda-Thakkar,Manali,"(31.634, 74.8723)","(32.2432, 77.1892)",Chocolate,36
+465,Ready-to-Eat Meals,2024-06-25,24,38.93,Dutta-Sood,Manali,Sachdev-Bora,Delhi,"(32.2432, 77.1892)","(28.7041, 77.1025)",Instant Noodles,38
+466,Canned Soup,2025-04-21,61,47.73,"Thakur, Doshi and Saxena",Faridabad,"Bath, Bala and Bir",Ludhiana,"(28.4089, 77.3178)","(30.901, 75.8573)",Sandwich,31
+467,Hot Dog,2025-03-31,62,16.98,"Thakur, Doshi and Saxena",Dehradun,"Bath, Bala and Bir",Gurgaon,"(30.3165, 78.0322)","(28.4595, 77.0266)",Pickles,2
+468,Instant Noodles,2024-11-23,63,61.07,Yogi LLC,Dehradun,"Butala, Goswami and Sandal",Manali,"(30.3165, 78.0322)","(32.2432, 77.1892)",Canned Soup,65
+469,Burgers,2025-03-19,87,64.3,Yogi LLC,Faridabad,Kunda-Thakkar,Delhi,"(28.4089, 77.3178)","(28.7041, 77.1025)",Sushi,27
+470,Pizza,2024-12-27,51,32.41,Dutta-Sood,Shimla,Sachdev-Bora,Gurgaon,"(31.1048, 77.1734)","(28.4595, 77.0266)",Pasta,24
+471,Pasta,2024-12-17,68,66.51,"Sangha, Sani and Sarraf",Delhi,Kunda-Thakkar,Amritsar,"(28.7041, 77.1025)","(31.634, 74.8723)",Energy Bars,58
+472,Salad,2024-08-19,19,14.94,Yogi LLC,Haridwar,"Bath, Bala and Bir",Gurgaon,"(29.9457, 78.1642)","(28.4595, 77.0266)",Ready-to-Eat Meals,50
+473,Pizza,2024-09-04,5,32.0,"Sangha, Sani and Sarraf",Shimla,Sachdev-Bora,Faridabad,"(31.1048, 77.1734)","(28.4089, 77.3178)",Pickles,6
+474,Pickles,2025-05-12,56,28.4,"Sangha, Sani and Sarraf",Ludhiana,"Bath, Bala and Bir",Ludhiana,"(30.901, 75.8573)","(30.901, 75.8573)",Wraps,67
+475,Burgers,2025-03-27,94,92.77,Dutta-Sood,Gurgaon,Bala Inc,Amritsar,"(28.4595, 77.0266)","(31.634, 74.8723)",Cereal,63
+476,Instant Noodles,2024-07-17,16,36.6,Bhatia-Ravi,Dehradun,"Bath, Bala and Bir",Delhi,"(30.3165, 78.0322)","(28.7041, 77.1025)",Ready-to-Eat Meals,2
+477,Wraps,2024-11-27,15,62.35,"Thakur, Doshi and Saxena",Manali,"Bath, Bala and Bir",Chandigarh,"(32.2432, 77.1892)","(30.7333, 76.7794)",Pasta,46
+478,Canned Soup,2025-01-04,32,65.43,Bhatia-Ravi,Faridabad,"Butala, Goswami and Sandal",Ludhiana,"(28.4089, 77.3178)","(30.901, 75.8573)",Biscuits,85
+479,Chips,2025-03-19,8,22.42,"Sangha, Sani and Sarraf",Amritsar,"Butala, Goswami and Sandal",Ludhiana,"(31.634, 74.8723)","(30.901, 75.8573)",Pizza,17
+480,Hot Dog,2025-02-19,52,63.08,Yogi LLC,Chandigarh,Sachdev-Bora,Manali,"(30.7333, 76.7794)","(32.2432, 77.1892)",Sushi,90
+481,Salad,2024-12-01,43,62.98,Yogi LLC,Gurgaon,"Bath, Bala and Bir",Shimla,"(28.4595, 77.0266)","(31.1048, 77.1734)",Sushi,5
+482,Instant Noodles,2025-03-19,22,81.84,"Thakur, Doshi and Saxena",Haridwar,"Bath, Bala and Bir",Chandigarh,"(29.9457, 78.1642)","(30.7333, 76.7794)",Sandwich,15
+483,Cereal,2024-12-22,42,61.67,Bhatia-Ravi,Chandigarh,"Bath, Bala and Bir",Ludhiana,"(30.7333, 76.7794)","(30.901, 75.8573)",Instant Noodles,2
+484,Instant Noodles,2024-12-09,98,23.21,Dutta-Sood,Haridwar,"Butala, Goswami and Sandal",Haridwar,"(29.9457, 78.1642)","(29.9457, 78.1642)",Sandwich,7
+485,Sushi,2025-01-06,87,35.78,Bhatia-Ravi,Manali,Bala Inc,Chandigarh,"(32.2432, 77.1892)","(30.7333, 76.7794)",Chocolate,57
+486,Salad,2024-09-16,30,73.51,Bhatia-Ravi,Shimla,"Bath, Bala and Bir",Delhi,"(31.1048, 77.1734)","(28.7041, 77.1025)",Cereal,44
+487,Energy Bars,2025-02-03,46,59.56,"Sangha, Sani and Sarraf",Delhi,Kunda-Thakkar,Gurgaon,"(28.7041, 77.1025)","(28.4595, 77.0266)",Cereal,56
+488,Tacos,2024-08-15,8,89.96,Bhatia-Ravi,Manali,"Butala, Goswami and Sandal",Chandigarh,"(32.2432, 77.1892)","(30.7333, 76.7794)",Pizza,24
+489,Sandwich,2024-08-07,73,69.24,Bhatia-Ravi,Gurgaon,Sachdev-Bora,Delhi,"(28.4595, 77.0266)","(28.7041, 77.1025)",Pickles,74
+490,Chips,2025-01-10,92,11.53,Bhatia-Ravi,Dehradun,Sachdev-Bora,Dehradun,"(30.3165, 78.0322)","(30.3165, 78.0322)",Burgers,51
+491,Tacos,2024-10-21,67,78.53,Dutta-Sood,Amritsar,Bala Inc,Amritsar,"(31.634, 74.8723)","(31.634, 74.8723)",Pickles,39
+492,Chips,2024-12-25,25,31.95,Yogi LLC,Shimla,Bala Inc,Manali,"(31.1048, 77.1734)","(32.2432, 77.1892)",Pasta,82
+493,Instant Noodles,2025-02-26,26,40.06,"Sangha, Sani and Sarraf",Gurgaon,Bala Inc,Haridwar,"(28.4595, 77.0266)","(29.9457, 78.1642)",Sushi,31
+494,Canned Soup,2024-12-30,95,44.24,Yogi LLC,Ludhiana,Kunda-Thakkar,Chandigarh,"(30.901, 75.8573)","(30.7333, 76.7794)",Instant Noodles,8
+495,Burgers,2025-01-22,46,94.04,Yogi LLC,Chandigarh,"Butala, Goswami and Sandal",Dehradun,"(30.7333, 76.7794)","(30.3165, 78.0322)",Tacos,49
+496,Chips,2024-12-25,98,94.27,"Sangha, Sani and Sarraf",Chandigarh,Kunda-Thakkar,Gurgaon,"(30.7333, 76.7794)","(28.4595, 77.0266)",Burgers,10
+497,Cereal,2024-06-13,22,75.56,"Sangha, Sani and Sarraf",Ludhiana,Bala Inc,Delhi,"(30.901, 75.8573)","(28.7041, 77.1025)",Pizza,36
+498,Hot Dog,2025-03-13,57,33.69,Dutta-Sood,Amritsar,Sachdev-Bora,Delhi,"(31.634, 74.8723)","(28.7041, 77.1025)",Ready-to-Eat Meals,19
+499,Chips,2025-01-27,45,13.68,Yogi LLC,Shimla,Kunda-Thakkar,Gurgaon,"(31.1048, 77.1734)","(28.4595, 77.0266)",Canned Soup,20
+500,Chips,2024-09-13,4,59.87,Dutta-Sood,Amritsar,Sachdev-Bora,Manali,"(31.634, 74.8723)","(32.2432, 77.1892)",Ready-to-Eat Meals,39

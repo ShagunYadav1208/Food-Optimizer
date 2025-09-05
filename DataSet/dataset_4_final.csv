@@ -1,0 +1,501 @@
+Serial No,Food Item,Expiry Date,Quantity,Price,Supplier,Supplier Coordinates,Organization,Organization Coordinates,Org. Food Item,Org. Required Quantity
+1,Sauce,2025-01-23,36,36.75,Ram Bhadur shop,"(28.9984401, 77.0258391)",SS mart,"(28.4047882, 76.9622017)",Cookies,78
+2,Pickles,2024-09-08,16,56.24,Ruchi food store,"(28.8293393, 77.5754803)",Chauhan General store,"(28.9239329, 77.0997257)",Sandwich,60
+3,Chips,2024-08-31,55,64.62,Raj mandir hyper market,"(28.7026332, 77.1490556)",Modern bazar,"(28.5632375, 77.2716569)",Cereal,12
+4,Hot Dog,2024-08-19,22,90.3,Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Singh Grocery store,"(28.460444, 77.0359367)",Pizza,77
+5,Pickles,2025-06-05,37,93.43,Gulshan store,"(28.6175188, 77.2999268)",Stop and shop,"(28.4031362, 77.0609294)",Instant Noodles,75
+6,Energy Bars,2024-07-02,21,95.44,Safal,"(28.6806383, 77.3081745)",Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Pasta,18
+7,Pickles,2024-09-17,79,50.56,Bansal store,"(28.7044444, 77.1551843)",Goyal super store,"(29.028907, 77.0753786)",Cookies,25
+8,Pizza,2024-11-06,86,18.46,Safal,"(28.6806383, 77.3081745)",24 seven,"(28.6971053, 77.1558191)",Wraps,28
+9,Pizza,2024-10-16,12,93.87,Gulshan store,"(28.6175188, 77.2999268)",Safal,"(28.6806383, 77.3081745)",Pasta,47
+10,Chips,2025-01-04,27,87.88,Fresh signature,"(28.7031926, 77.2657242)",SS mart,"(28.4047882, 76.9622017)",Energy Bars,35
+11,Pickles,2024-09-20,83,72.57,Singh Grocery store,"(28.460444, 77.0359367)",Shree Sham store,"(28.6076656, 76.9833979)",Instant Noodles,45
+12,Hot Dog,2024-10-24,51,57.83,Mayara grocery store,"(28.6311043, 76.9668264)",Chauhan General store,"(28.9239329, 77.0997257)",Wraps,70
+13,Salad,2024-09-15,81,35.66,24 seven,"(28.6971053, 77.1558191)",The daily mart,"(28.4537472, 77.3131505)",Sandwich,21
+14,Cookies,2024-12-23,52,52.74,Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Shree Sham store,"(28.6076656, 76.9833979)",Chips,80
+15,Sauce,2024-12-15,14,86.5,Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Singh Grocery store,"(28.460444, 77.0359367)",Tacos,85
+16,Chips,2024-12-14,41,19.72,Ruchi food store,"(28.8293393, 77.5754803)",Fresh signature,"(28.7031926, 77.2657242)",Pickles,53
+17,Biscuits,2024-11-28,58,63.99,Gulshan store,"(28.6175188, 77.2999268)",D Mart,"(28.5948343, 77.4334929)",Chocolate,43
+18,Chocolate,2025-04-19,80,28.7,Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Ram Bhadur shop,"(28.9984401, 77.0258391)",Pasta,55
+19,Chips,2025-02-12,99,21.96,Safal,"(28.6806383, 77.3081745)",Chauhan General store,"(28.9239329, 77.0997257)",Hot Dog,15
+20,Biscuits,2024-11-07,57,31.68,Singh Grocery store,"(28.460444, 77.0359367)",Singh Grocery store,"(28.460444, 77.0359367)",Chocolate,41
+21,Cereal,2024-07-30,55,56.62,Fresh signature,"(28.7031926, 77.2657242)",D Mart,"(28.5948343, 77.4334929)",Chips,7
+22,Sandwich,2024-12-30,27,94.46,Stop and shop,"(28.4031362, 77.0609294)",Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Pasta,97
+23,Cereal,2025-05-19,76,10.34,Safal,"(28.6806383, 77.3081745)",SS mart,"(28.4047882, 76.9622017)",Cookies,29
+24,Energy Bars,2024-12-10,89,59.54,The daily mart,"(28.4537472, 77.3131505)",Safal,"(28.6806383, 77.3081745)",Pasta,13
+25,Wraps,2024-10-26,39,90.24,Singh Grocery store,"(28.460444, 77.0359367)",Chauhan General store,"(28.9239329, 77.0997257)",Wraps,19
+26,Wraps,2025-04-20,21,52.24,Bansal store,"(28.7044444, 77.1551843)",Fresh signature,"(28.7031926, 77.2657242)",Hot Dog,90
+27,Pizza,2024-08-04,71,32.47,Shree Sham store,"(28.6076656, 76.9833979)",Modern bazar,"(28.5632375, 77.2716569)",Tacos,31
+28,Wraps,2024-12-12,22,56.42,Singh Grocery store,"(28.460444, 77.0359367)",Stop and shop,"(28.4031362, 77.0609294)",Tacos,90
+29,Hot Dog,2024-06-29,62,27.4,Safal,"(28.6806383, 77.3081745)",Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Cereal,40
+30,Salad,2025-03-31,81,34.94,Mayara grocery store,"(28.6311043, 76.9668264)",Ruchi food store,"(28.8293393, 77.5754803)",Instant Noodles,37
+31,Pickles,2024-12-02,44,98.61,Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",24 seven,"(28.6971053, 77.1558191)",Salad,60
+32,Pickles,2025-04-06,33,78.71,Raj mandir hyper market,"(28.7026332, 77.1490556)",Singh Grocery store,"(28.460444, 77.0359367)",Cookies,96
+33,Hot Dog,2024-07-25,18,57.55,24 seven,"(28.6971053, 77.1558191)",Raj mandir hyper market,"(28.7026332, 77.1490556)",Sushi,100
+34,Burgers,2025-02-06,52,66.83,Safal,"(28.6806383, 77.3081745)",Stop and shop,"(28.4031362, 77.0609294)",Pickles,77
+35,Cereal,2025-05-15,71,81.14,Fresh signature,"(28.7031926, 77.2657242)",Singh Grocery store,"(28.460444, 77.0359367)",Canned Soup,27
+36,Chips,2024-08-22,67,75.71,Gulshan store,"(28.6175188, 77.2999268)",D Mart,"(28.5948343, 77.4334929)",Salad,9
+37,Hot Dog,2024-12-23,17,32.78,Stop and shop,"(28.4031362, 77.0609294)",Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Hot Dog,94
+38,Burgers,2024-07-17,33,78.45,Shree Sham store,"(28.6076656, 76.9833979)",Mayara grocery store,"(28.6311043, 76.9668264)",Sauce,97
+39,Pickles,2025-04-08,86,25.79,Modern bazar,"(28.5632375, 77.2716569)",Ruchi food store,"(28.8293393, 77.5754803)",Hot Dog,5
+40,Energy Bars,2025-04-23,64,92.93,Goyal super store,"(29.028907, 77.0753786)",Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Hot Dog,12
+41,Ready-to-Eat Meals,2025-05-01,89,43.47,Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Mayara grocery store,"(28.6311043, 76.9668264)",Canned Soup,20
+42,Sushi,2024-10-22,83,64.79,Shree Sham store,"(28.6076656, 76.9833979)",Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Pickles,34
+43,Pizza,2024-12-15,90,73.47,Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Chauhan General store,"(28.9239329, 77.0997257)",Biscuits,57
+44,Pizza,2025-03-19,89,87.76,Chauhan General store,"(28.9239329, 77.0997257)",D Mart,"(28.5948343, 77.4334929)",Salad,30
+45,Burgers,2024-10-19,94,60.68,Bansal store,"(28.7044444, 77.1551843)",Modern bazar,"(28.5632375, 77.2716569)",Tacos,42
+46,Chocolate,2024-08-14,22,17.38,Bansal store,"(28.7044444, 77.1551843)",Stop and shop,"(28.4031362, 77.0609294)",Sushi,6
+47,Sushi,2024-12-02,16,75.64,Fresh signature,"(28.7031926, 77.2657242)",Ruchi food store,"(28.8293393, 77.5754803)",Tacos,70
+48,Cookies,2024-11-28,67,41.56,The daily mart,"(28.4537472, 77.3131505)",24 seven,"(28.6971053, 77.1558191)",Instant Noodles,80
+49,Ready-to-Eat Meals,2024-11-24,21,58.17,Gulshan store,"(28.6175188, 77.2999268)",24 seven,"(28.6971053, 77.1558191)",Pasta,63
+50,Instant Noodles,2024-06-28,72,74.26,Goyal super store,"(29.028907, 77.0753786)",Bansal store,"(28.7044444, 77.1551843)",Sandwich,27
+51,Wraps,2024-12-12,36,41.2,Singh Grocery store,"(28.460444, 77.0359367)",Safal,"(28.6806383, 77.3081745)",Chips,1
+52,Pizza,2025-04-25,14,50.7,Mayara grocery store,"(28.6311043, 76.9668264)",Stop and shop,"(28.4031362, 77.0609294)",Chips,29
+53,Tacos,2024-07-03,73,68.75,Stop and shop,"(28.4031362, 77.0609294)",Ruchi food store,"(28.8293393, 77.5754803)",Pickles,39
+54,Hot Dog,2024-09-01,71,63.78,Ram Bhadur shop,"(28.9984401, 77.0258391)",Stop and shop,"(28.4031362, 77.0609294)",Energy Bars,54
+55,Ready-to-Eat Meals,2024-07-21,70,57.94,Bansal store,"(28.7044444, 77.1551843)",Ruchi food store,"(28.8293393, 77.5754803)",Chips,85
+56,Hot Dog,2024-12-02,8,42.68,Chauhan General store,"(28.9239329, 77.0997257)",Gulshan store,"(28.6175188, 77.2999268)",Instant Noodles,90
+57,Canned Soup,2025-05-16,3,14.67,Raj mandir hyper market,"(28.7026332, 77.1490556)",Shree Sham store,"(28.6076656, 76.9833979)",Chocolate,78
+58,Chocolate,2024-09-08,53,20.01,Bansal store,"(28.7044444, 77.1551843)",Fresh signature,"(28.7031926, 77.2657242)",Tacos,26
+59,Chocolate,2024-12-22,86,28.96,Goyal super store,"(29.028907, 77.0753786)",Fresh signature,"(28.7031926, 77.2657242)",Tacos,95
+60,Burgers,2025-02-13,69,45.96,Gulshan store,"(28.6175188, 77.2999268)",SS mart,"(28.4047882, 76.9622017)",Sauce,40
+61,Cereal,2025-03-07,39,46.61,Singh Grocery store,"(28.460444, 77.0359367)",D Mart,"(28.5948343, 77.4334929)",Biscuits,82
+62,Pizza,2025-04-16,1,52.37,Bansal store,"(28.7044444, 77.1551843)",Ruchi food store,"(28.8293393, 77.5754803)",Canned Soup,23
+63,Pizza,2025-04-30,7,41.25,Raj mandir hyper market,"(28.7026332, 77.1490556)",Goyal super store,"(29.028907, 77.0753786)",Energy Bars,61
+64,Canned Soup,2024-09-24,49,58.85,Gulshan store,"(28.6175188, 77.2999268)",Mayara grocery store,"(28.6311043, 76.9668264)",Tacos,80
+65,Chips,2024-06-21,32,53.74,Ram Bhadur shop,"(28.9984401, 77.0258391)",D Mart,"(28.5948343, 77.4334929)",Canned Soup,34
+66,Sushi,2025-03-31,38,51.48,D Mart,"(28.5948343, 77.4334929)",Raj mandir hyper market,"(28.7026332, 77.1490556)",Salad,95
+67,Sushi,2025-03-24,53,27.14,Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",The daily mart,"(28.4537472, 77.3131505)",Sandwich,79
+68,Pasta,2025-05-15,35,50.95,24 seven,"(28.6971053, 77.1558191)",Raj mandir hyper market,"(28.7026332, 77.1490556)",Ready-to-Eat Meals,58
+69,Burgers,2025-04-26,88,48.64,Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Ruchi food store,"(28.8293393, 77.5754803)",Hot Dog,100
+70,Sandwich,2024-10-10,19,37.56,Gulshan store,"(28.6175188, 77.2999268)",Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Energy Bars,87
+71,Tacos,2024-12-03,98,78.01,24 seven,"(28.6971053, 77.1558191)",D Mart,"(28.5948343, 77.4334929)",Biscuits,64
+72,Pasta,2025-06-10,62,89.51,Singh Grocery store,"(28.460444, 77.0359367)",Ram Bhadur shop,"(28.9984401, 77.0258391)",Tacos,47
+73,Instant Noodles,2025-01-02,68,26.23,Modern bazar,"(28.5632375, 77.2716569)",Ruchi food store,"(28.8293393, 77.5754803)",Chips,12
+74,Hot Dog,2025-04-15,29,45.97,Ram Bhadur shop,"(28.9984401, 77.0258391)",Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Hot Dog,35
+75,Pickles,2024-11-04,1,64.54,Singh Grocery store,"(28.460444, 77.0359367)",SS mart,"(28.4047882, 76.9622017)",Wraps,28
+76,Pickles,2024-10-19,55,50.94,Shree Sham store,"(28.6076656, 76.9833979)",Stop and shop,"(28.4031362, 77.0609294)",Chips,94
+77,Pasta,2024-08-06,28,93.71,Mayara grocery store,"(28.6311043, 76.9668264)",24 seven,"(28.6971053, 77.1558191)",Pickles,31
+78,Instant Noodles,2025-04-14,69,52.41,D Mart,"(28.5948343, 77.4334929)",Gulshan store,"(28.6175188, 77.2999268)",Cookies,69
+79,Chocolate,2024-08-24,29,33.8,SS mart,"(28.4047882, 76.9622017)",Modern bazar,"(28.5632375, 77.2716569)",Pizza,9
+80,Pickles,2024-10-06,25,37.43,Shree Sham store,"(28.6076656, 76.9833979)",Shree Sham store,"(28.6076656, 76.9833979)",Pickles,95
+81,Instant Noodles,2024-06-24,32,34.05,Ruchi food store,"(28.8293393, 77.5754803)",24 seven,"(28.6971053, 77.1558191)",Salad,53
+82,Chocolate,2024-12-12,81,13.84,D Mart,"(28.5948343, 77.4334929)",The daily mart,"(28.4537472, 77.3131505)",Burgers,52
+83,Biscuits,2024-08-06,20,31.26,Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Safal,"(28.6806383, 77.3081745)",Salad,99
+84,Sauce,2025-03-14,29,92.89,SS mart,"(28.4047882, 76.9622017)",Ram Bhadur shop,"(28.9984401, 77.0258391)",Cereal,68
+85,Pizza,2025-02-10,1,43.97,Stop and shop,"(28.4031362, 77.0609294)",D Mart,"(28.5948343, 77.4334929)",Canned Soup,79
+86,Hot Dog,2025-03-05,89,15.67,Goyal super store,"(29.028907, 77.0753786)",Mayara grocery store,"(28.6311043, 76.9668264)",Cereal,65
+87,Biscuits,2025-02-08,30,88.11,Shree Sham store,"(28.6076656, 76.9833979)",Ram Bhadur shop,"(28.9984401, 77.0258391)",Burgers,86
+88,Chocolate,2024-06-28,18,60.54,The daily mart,"(28.4537472, 77.3131505)",Mayara grocery store,"(28.6311043, 76.9668264)",Chocolate,78
+89,Pizza,2024-10-12,8,64.04,Chauhan General store,"(28.9239329, 77.0997257)",24 seven,"(28.6971053, 77.1558191)",Sushi,53
+90,Wraps,2024-08-25,43,85.69,Singh Grocery store,"(28.460444, 77.0359367)",Chauhan General store,"(28.9239329, 77.0997257)",Biscuits,54
+91,Hot Dog,2024-08-08,94,67.43,The daily mart,"(28.4537472, 77.3131505)",24 seven,"(28.6971053, 77.1558191)",Chocolate,87
+92,Chips,2024-06-30,30,38.69,Chauhan General store,"(28.9239329, 77.0997257)",Ram Bhadur shop,"(28.9984401, 77.0258391)",Chips,37
+93,Instant Noodles,2025-05-07,25,33.9,Stop and shop,"(28.4031362, 77.0609294)",Gulshan store,"(28.6175188, 77.2999268)",Sandwich,58
+94,Pasta,2024-11-09,44,53.26,The daily mart,"(28.4537472, 77.3131505)",Mayara grocery store,"(28.6311043, 76.9668264)",Cereal,16
+95,Hot Dog,2025-01-16,62,31.65,Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",24 seven,"(28.6971053, 77.1558191)",Instant Noodles,55
+96,Hot Dog,2024-07-22,34,60.11,Ruchi food store,"(28.8293393, 77.5754803)",Shree Sham store,"(28.6076656, 76.9833979)",Cereal,76
+97,Sauce,2024-12-13,74,64.8,24 seven,"(28.6971053, 77.1558191)",SS mart,"(28.4047882, 76.9622017)",Cereal,70
+98,Chips,2024-08-29,88,98.36,Modern bazar,"(28.5632375, 77.2716569)",Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Wraps,97
+99,Energy Bars,2024-11-05,64,38.19,Ram Bhadur shop,"(28.9984401, 77.0258391)",Singh Grocery store,"(28.460444, 77.0359367)",Ready-to-Eat Meals,6
+100,Cookies,2024-10-01,22,66.11,Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",The daily mart,"(28.4537472, 77.3131505)",Wraps,5
+101,Biscuits,2025-02-27,82,84.47,Fresh signature,"(28.7031926, 77.2657242)",Mayara grocery store,"(28.6311043, 76.9668264)",Ready-to-Eat Meals,62
+102,Pasta,2024-08-11,82,94.4,Bansal store,"(28.7044444, 77.1551843)",Shree Sham store,"(28.6076656, 76.9833979)",Sandwich,58
+103,Sauce,2025-01-02,49,48.04,Modern bazar,"(28.5632375, 77.2716569)",24 seven,"(28.6971053, 77.1558191)",Ready-to-Eat Meals,26
+104,Salad,2025-06-12,30,35.87,Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Gulshan store,"(28.6175188, 77.2999268)",Instant Noodles,92
+105,Pickles,2024-10-21,46,53.56,Gulshan store,"(28.6175188, 77.2999268)",Raj mandir hyper market,"(28.7026332, 77.1490556)",Canned Soup,36
+106,Chips,2024-12-15,30,74.3,Chauhan General store,"(28.9239329, 77.0997257)",Singh Grocery store,"(28.460444, 77.0359367)",Wraps,97
+107,Burgers,2024-11-27,26,52.98,Modern bazar,"(28.5632375, 77.2716569)",Modern bazar,"(28.5632375, 77.2716569)",Burgers,48
+108,Burgers,2024-09-08,22,91.86,Fresh signature,"(28.7031926, 77.2657242)",Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Chocolate,16
+109,Chocolate,2025-02-22,82,57.9,Singh Grocery store,"(28.460444, 77.0359367)",Modern bazar,"(28.5632375, 77.2716569)",Cookies,69
+110,Cookies,2025-04-24,67,47.97,Modern bazar,"(28.5632375, 77.2716569)",Fresh signature,"(28.7031926, 77.2657242)",Cereal,64
+111,Pizza,2024-08-09,6,14.55,Bansal store,"(28.7044444, 77.1551843)",Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Biscuits,24
+112,Biscuits,2024-06-24,80,22.7,Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Stop and shop,"(28.4031362, 77.0609294)",Chips,69
+113,Canned Soup,2025-01-26,26,48.5,Modern bazar,"(28.5632375, 77.2716569)",24 seven,"(28.6971053, 77.1558191)",Canned Soup,35
+114,Ready-to-Eat Meals,2024-08-20,86,97.33,SS mart,"(28.4047882, 76.9622017)",Chauhan General store,"(28.9239329, 77.0997257)",Chips,22
+115,Instant Noodles,2025-02-02,4,58.24,Raj mandir hyper market,"(28.7026332, 77.1490556)",Mayara grocery store,"(28.6311043, 76.9668264)",Hot Dog,36
+116,Burgers,2024-12-23,73,73.1,Modern bazar,"(28.5632375, 77.2716569)",24 seven,"(28.6971053, 77.1558191)",Biscuits,25
+117,Biscuits,2025-01-04,4,79.13,Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Goyal super store,"(29.028907, 77.0753786)",Ready-to-Eat Meals,10
+118,Burgers,2024-10-03,72,23.29,Modern bazar,"(28.5632375, 77.2716569)",D Mart,"(28.5948343, 77.4334929)",Pickles,49
+119,Wraps,2024-07-17,86,46.52,Singh Grocery store,"(28.460444, 77.0359367)",24 seven,"(28.6971053, 77.1558191)",Salad,56
+120,Burgers,2025-02-21,33,80.59,Ruchi food store,"(28.8293393, 77.5754803)",Goyal super store,"(29.028907, 77.0753786)",Burgers,22
+121,Tacos,2025-02-02,48,31.31,The daily mart,"(28.4537472, 77.3131505)",Bansal store,"(28.7044444, 77.1551843)",Biscuits,100
+122,Sushi,2024-11-23,10,74.1,Goyal super store,"(29.028907, 77.0753786)",D Mart,"(28.5948343, 77.4334929)",Sushi,18
+123,Cereal,2024-11-27,93,32.18,Bansal store,"(28.7044444, 77.1551843)",SS mart,"(28.4047882, 76.9622017)",Pickles,63
+124,Wraps,2025-02-04,19,29.48,D Mart,"(28.5948343, 77.4334929)",Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Tacos,5
+125,Pizza,2024-08-23,59,23.07,Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Chauhan General store,"(28.9239329, 77.0997257)",Instant Noodles,94
+126,Burgers,2025-01-07,57,35.05,Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Mayara grocery store,"(28.6311043, 76.9668264)",Instant Noodles,24
+127,Chips,2024-10-24,60,95.06,Fresh signature,"(28.7031926, 77.2657242)",Singh Grocery store,"(28.460444, 77.0359367)",Pizza,44
+128,Cookies,2024-06-18,97,13.65,Safal,"(28.6806383, 77.3081745)",The daily mart,"(28.4537472, 77.3131505)",Wraps,66
+129,Chips,2025-03-27,72,43.03,SS mart,"(28.4047882, 76.9622017)",24 seven,"(28.6971053, 77.1558191)",Salad,73
+130,Instant Noodles,2025-05-27,90,46.31,SS mart,"(28.4047882, 76.9622017)",Ruchi food store,"(28.8293393, 77.5754803)",Pizza,95
+131,Tacos,2025-03-01,78,28.4,Singh Grocery store,"(28.460444, 77.0359367)",D Mart,"(28.5948343, 77.4334929)",Salad,79
+132,Pickles,2025-04-17,38,69.89,Singh Grocery store,"(28.460444, 77.0359367)",The daily mart,"(28.4537472, 77.3131505)",Tacos,12
+133,Cookies,2025-01-18,28,18.69,Safal,"(28.6806383, 77.3081745)",Ram Bhadur shop,"(28.9984401, 77.0258391)",Chocolate,75
+134,Canned Soup,2024-08-07,86,44.59,Goyal super store,"(29.028907, 77.0753786)",24 seven,"(28.6971053, 77.1558191)",Tacos,93
+135,Ready-to-Eat Meals,2024-12-15,23,59.52,Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Ruchi food store,"(28.8293393, 77.5754803)",Canned Soup,44
+136,Energy Bars,2024-11-21,73,19.09,SS mart,"(28.4047882, 76.9622017)",Mayara grocery store,"(28.6311043, 76.9668264)",Sushi,16
+137,Chocolate,2024-10-11,99,56.87,Safal,"(28.6806383, 77.3081745)",Fresh signature,"(28.7031926, 77.2657242)",Pasta,25
+138,Canned Soup,2025-04-16,71,99.02,Modern bazar,"(28.5632375, 77.2716569)",Shree Sham store,"(28.6076656, 76.9833979)",Cookies,15
+139,Pickles,2024-08-08,4,89.07,Ruchi food store,"(28.8293393, 77.5754803)",Ruchi food store,"(28.8293393, 77.5754803)",Energy Bars,91
+140,Hot Dog,2025-04-04,13,32.07,Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Goyal super store,"(29.028907, 77.0753786)",Pickles,84
+141,Cookies,2024-09-18,81,53.86,Chauhan General store,"(28.9239329, 77.0997257)",Goyal super store,"(29.028907, 77.0753786)",Biscuits,96
+142,Biscuits,2025-03-01,29,89.55,The daily mart,"(28.4537472, 77.3131505)",Ruchi food store,"(28.8293393, 77.5754803)",Hot Dog,18
+143,Ready-to-Eat Meals,2025-04-17,15,54.76,Singh Grocery store,"(28.460444, 77.0359367)",Fresh signature,"(28.7031926, 77.2657242)",Tacos,63
+144,Cookies,2024-08-30,70,69.32,24 seven,"(28.6971053, 77.1558191)",Safal,"(28.6806383, 77.3081745)",Chips,21
+145,Hot Dog,2024-07-09,82,18.92,Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Raj mandir hyper market,"(28.7026332, 77.1490556)",Pickles,48
+146,Chocolate,2024-08-27,11,71.83,Stop and shop,"(28.4031362, 77.0609294)",Goyal super store,"(29.028907, 77.0753786)",Pasta,93
+147,Wraps,2025-01-11,18,37.73,Bansal store,"(28.7044444, 77.1551843)",Chauhan General store,"(28.9239329, 77.0997257)",Instant Noodles,5
+148,Canned Soup,2024-07-24,14,10.03,Modern bazar,"(28.5632375, 77.2716569)",Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Energy Bars,75
+149,Pizza,2025-03-14,49,63.43,Safal,"(28.6806383, 77.3081745)",Ruchi food store,"(28.8293393, 77.5754803)",Cereal,95
+150,Pickles,2024-07-31,13,66.39,Mayara grocery store,"(28.6311043, 76.9668264)",Raj mandir hyper market,"(28.7026332, 77.1490556)",Canned Soup,66
+151,Canned Soup,2025-01-09,65,70.79,Goyal super store,"(29.028907, 77.0753786)",Safal,"(28.6806383, 77.3081745)",Cereal,71
+152,Biscuits,2025-01-31,74,19.62,Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Chauhan General store,"(28.9239329, 77.0997257)",Canned Soup,65
+153,Sushi,2024-08-30,48,34.71,Stop and shop,"(28.4031362, 77.0609294)",24 seven,"(28.6971053, 77.1558191)",Burgers,14
+154,Chocolate,2024-09-04,19,24.15,Singh Grocery store,"(28.460444, 77.0359367)",SS mart,"(28.4047882, 76.9622017)",Sushi,71
+155,Sauce,2024-09-16,26,89.15,SS mart,"(28.4047882, 76.9622017)",Singh Grocery store,"(28.460444, 77.0359367)",Sushi,91
+156,Pizza,2024-06-24,5,39.85,Raj mandir hyper market,"(28.7026332, 77.1490556)",Safal,"(28.6806383, 77.3081745)",Chocolate,76
+157,Pickles,2025-06-16,30,50.72,24 seven,"(28.6971053, 77.1558191)",24 seven,"(28.6971053, 77.1558191)",Chips,3
+158,Burgers,2024-12-15,73,13.63,Stop and shop,"(28.4031362, 77.0609294)",Bansal store,"(28.7044444, 77.1551843)",Hot Dog,12
+159,Biscuits,2024-07-20,26,60.17,Goyal super store,"(29.028907, 77.0753786)",24 seven,"(28.6971053, 77.1558191)",Sushi,40
+160,Salad,2024-08-14,86,71.28,Mayara grocery store,"(28.6311043, 76.9668264)",Ram Bhadur shop,"(28.9984401, 77.0258391)",Salad,56
+161,Salad,2025-03-28,59,99.31,Ram Bhadur shop,"(28.9984401, 77.0258391)",Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Energy Bars,52
+162,Tacos,2025-05-31,93,74.24,Goyal super store,"(29.028907, 77.0753786)",24 seven,"(28.6971053, 77.1558191)",Energy Bars,88
+163,Salad,2024-09-07,94,61.06,Chauhan General store,"(28.9239329, 77.0997257)",Raj mandir hyper market,"(28.7026332, 77.1490556)",Burgers,40
+164,Salad,2025-02-23,93,89.87,Ram Bhadur shop,"(28.9984401, 77.0258391)",Goyal super store,"(29.028907, 77.0753786)",Sushi,53
+165,Canned Soup,2024-10-07,90,39.79,Ram Bhadur shop,"(28.9984401, 77.0258391)",Ruchi food store,"(28.8293393, 77.5754803)",Ready-to-Eat Meals,44
+166,Salad,2024-12-16,37,43.87,Stop and shop,"(28.4031362, 77.0609294)",Mayara grocery store,"(28.6311043, 76.9668264)",Canned Soup,76
+167,Chocolate,2024-08-18,83,38.73,Bansal store,"(28.7044444, 77.1551843)",Raj mandir hyper market,"(28.7026332, 77.1490556)",Energy Bars,96
+168,Wraps,2024-08-02,53,84.8,Bansal store,"(28.7044444, 77.1551843)",Fresh signature,"(28.7031926, 77.2657242)",Chocolate,16
+169,Chocolate,2025-02-12,72,38.61,Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",24 seven,"(28.6971053, 77.1558191)",Tacos,97
+170,Biscuits,2024-10-13,54,91.06,Singh Grocery store,"(28.460444, 77.0359367)",Mayara grocery store,"(28.6311043, 76.9668264)",Cereal,17
+171,Sandwich,2024-09-30,52,96.97,Stop and shop,"(28.4031362, 77.0609294)",Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Wraps,90
+172,Sandwich,2024-12-29,45,15.76,Shree Sham store,"(28.6076656, 76.9833979)",Mayara grocery store,"(28.6311043, 76.9668264)",Pasta,31
+173,Biscuits,2025-05-14,60,87.29,Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Fresh signature,"(28.7031926, 77.2657242)",Cereal,19
+174,Hot Dog,2024-10-07,77,74.32,SS mart,"(28.4047882, 76.9622017)",Modern bazar,"(28.5632375, 77.2716569)",Sushi,86
+175,Cereal,2025-05-07,19,61.7,Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Chauhan General store,"(28.9239329, 77.0997257)",Chocolate,50
+176,Cereal,2024-11-18,87,21.94,Chauhan General store,"(28.9239329, 77.0997257)",Gulshan store,"(28.6175188, 77.2999268)",Instant Noodles,59
+177,Ready-to-Eat Meals,2025-03-30,63,13.87,24 seven,"(28.6971053, 77.1558191)",Singh Grocery store,"(28.460444, 77.0359367)",Salad,87
+178,Canned Soup,2024-08-31,75,90.8,Raj mandir hyper market,"(28.7026332, 77.1490556)",Ruchi food store,"(28.8293393, 77.5754803)",Wraps,15
+179,Cookies,2025-05-21,68,66.91,Modern bazar,"(28.5632375, 77.2716569)",Shree Sham store,"(28.6076656, 76.9833979)",Sandwich,62
+180,Ready-to-Eat Meals,2025-04-10,73,87.48,Mayara grocery store,"(28.6311043, 76.9668264)",SS mart,"(28.4047882, 76.9622017)",Sushi,50
+181,Ready-to-Eat Meals,2025-02-07,16,25.55,Shree Sham store,"(28.6076656, 76.9833979)",Ram Bhadur shop,"(28.9984401, 77.0258391)",Salad,30
+182,Instant Noodles,2024-08-13,61,37.68,Bansal store,"(28.7044444, 77.1551843)",Gulshan store,"(28.6175188, 77.2999268)",Sauce,21
+183,Biscuits,2024-10-31,50,37.53,Chauhan General store,"(28.9239329, 77.0997257)",Safal,"(28.6806383, 77.3081745)",Chips,5
+184,Pasta,2024-10-17,80,72.56,Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Gulshan store,"(28.6175188, 77.2999268)",Wraps,8
+185,Hot Dog,2025-03-21,17,67.06,Ruchi food store,"(28.8293393, 77.5754803)",Bansal store,"(28.7044444, 77.1551843)",Hot Dog,53
+186,Chips,2025-01-30,28,81.91,Ram Bhadur shop,"(28.9984401, 77.0258391)",Gulshan store,"(28.6175188, 77.2999268)",Salad,32
+187,Chips,2024-12-26,6,46.94,The daily mart,"(28.4537472, 77.3131505)",D Mart,"(28.5948343, 77.4334929)",Hot Dog,84
+188,Sauce,2024-09-07,37,55.54,Ram Bhadur shop,"(28.9984401, 77.0258391)",Modern bazar,"(28.5632375, 77.2716569)",Canned Soup,96
+189,Biscuits,2024-06-27,13,29.24,Modern bazar,"(28.5632375, 77.2716569)",Gulshan store,"(28.6175188, 77.2999268)",Chocolate,97
+190,Chocolate,2025-04-27,61,94.06,Gulshan store,"(28.6175188, 77.2999268)",Ram Bhadur shop,"(28.9984401, 77.0258391)",Sushi,16
+191,Tacos,2025-03-06,79,72.54,Ram Bhadur shop,"(28.9984401, 77.0258391)",Goyal super store,"(29.028907, 77.0753786)",Cereal,63
+192,Chips,2024-10-23,9,24.04,Chauhan General store,"(28.9239329, 77.0997257)",Safal,"(28.6806383, 77.3081745)",Ready-to-Eat Meals,77
+193,Biscuits,2025-02-02,55,76.02,Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",24 seven,"(28.6971053, 77.1558191)",Ready-to-Eat Meals,58
+194,Chips,2025-03-03,28,23.28,Ruchi food store,"(28.8293393, 77.5754803)",Modern bazar,"(28.5632375, 77.2716569)",Pasta,74
+195,Pickles,2024-10-07,11,63.03,Gulshan store,"(28.6175188, 77.2999268)",Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Cookies,75
+196,Cereal,2025-04-13,37,77.08,Safal,"(28.6806383, 77.3081745)",Mayara grocery store,"(28.6311043, 76.9668264)",Salad,86
+197,Pizza,2024-10-22,44,84.9,Shree Sham store,"(28.6076656, 76.9833979)",The daily mart,"(28.4537472, 77.3131505)",Sushi,68
+198,Chocolate,2024-11-17,74,21.88,D Mart,"(28.5948343, 77.4334929)",Bansal store,"(28.7044444, 77.1551843)",Salad,11
+199,Cereal,2024-09-01,80,32.25,Ruchi food store,"(28.8293393, 77.5754803)",Bansal store,"(28.7044444, 77.1551843)",Sauce,63
+200,Chocolate,2024-07-19,29,40.86,Stop and shop,"(28.4031362, 77.0609294)",D Mart,"(28.5948343, 77.4334929)",Energy Bars,35
+201,Ready-to-Eat Meals,2025-04-23,96,72.43,Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Modern bazar,"(28.5632375, 77.2716569)",Hot Dog,68
+202,Biscuits,2024-08-27,40,74.21,Fresh signature,"(28.7031926, 77.2657242)",Raj mandir hyper market,"(28.7026332, 77.1490556)",Pizza,87
+203,Ready-to-Eat Meals,2025-02-19,36,40.18,24 seven,"(28.6971053, 77.1558191)",Raj mandir hyper market,"(28.7026332, 77.1490556)",Chips,59
+204,Canned Soup,2025-03-08,88,92.73,24 seven,"(28.6971053, 77.1558191)",Goyal super store,"(29.028907, 77.0753786)",Instant Noodles,12
+205,Canned Soup,2025-04-23,28,46.95,Chauhan General store,"(28.9239329, 77.0997257)",Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Chocolate,22
+206,Burgers,2024-10-06,7,29.46,Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Pasta,32
+207,Chocolate,2025-04-23,79,35.37,Chauhan General store,"(28.9239329, 77.0997257)",Stop and shop,"(28.4031362, 77.0609294)",Biscuits,87
+208,Instant Noodles,2025-04-12,37,49.0,Safal,"(28.6806383, 77.3081745)",Singh Grocery store,"(28.460444, 77.0359367)",Cereal,53
+209,Sushi,2025-05-24,19,36.95,D Mart,"(28.5948343, 77.4334929)",Modern bazar,"(28.5632375, 77.2716569)",Pizza,21
+210,Sushi,2025-04-24,61,45.58,The daily mart,"(28.4537472, 77.3131505)",Chauhan General store,"(28.9239329, 77.0997257)",Chips,51
+211,Pizza,2024-08-18,76,15.44,Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Pizza,17
+212,Chocolate,2024-07-29,58,93.59,Modern bazar,"(28.5632375, 77.2716569)",Singh Grocery store,"(28.460444, 77.0359367)",Pickles,16
+213,Cereal,2024-08-24,31,88.85,Gulshan store,"(28.6175188, 77.2999268)",Ram Bhadur shop,"(28.9984401, 77.0258391)",Tacos,74
+214,Hot Dog,2025-02-06,80,59.87,The daily mart,"(28.4537472, 77.3131505)",SS mart,"(28.4047882, 76.9622017)",Chocolate,55
+215,Hot Dog,2024-07-03,27,75.84,D Mart,"(28.5948343, 77.4334929)",SS mart,"(28.4047882, 76.9622017)",Pasta,48
+216,Hot Dog,2024-07-09,76,14.51,Ram Bhadur shop,"(28.9984401, 77.0258391)",Modern bazar,"(28.5632375, 77.2716569)",Pasta,17
+217,Wraps,2025-04-19,67,90.29,The daily mart,"(28.4537472, 77.3131505)",Ram Bhadur shop,"(28.9984401, 77.0258391)",Cookies,82
+218,Wraps,2024-12-21,83,66.35,Goyal super store,"(29.028907, 77.0753786)",24 seven,"(28.6971053, 77.1558191)",Salad,42
+219,Tacos,2024-10-14,83,91.1,The daily mart,"(28.4537472, 77.3131505)",SS mart,"(28.4047882, 76.9622017)",Cookies,87
+220,Salad,2025-02-28,68,66.42,Shree Sham store,"(28.6076656, 76.9833979)",The daily mart,"(28.4537472, 77.3131505)",Tacos,98
+221,Wraps,2024-07-15,12,35.94,Chauhan General store,"(28.9239329, 77.0997257)",Ruchi food store,"(28.8293393, 77.5754803)",Pizza,86
+222,Sushi,2024-08-14,93,52.78,SS mart,"(28.4047882, 76.9622017)",Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Chips,73
+223,Pizza,2025-06-01,43,79.91,Goyal super store,"(29.028907, 77.0753786)",Ram Bhadur shop,"(28.9984401, 77.0258391)",Pizza,65
+224,Burgers,2024-11-23,91,14.59,Chauhan General store,"(28.9239329, 77.0997257)",Singh Grocery store,"(28.460444, 77.0359367)",Cereal,65
+225,Burgers,2025-04-30,82,94.79,Ruchi food store,"(28.8293393, 77.5754803)",Raj mandir hyper market,"(28.7026332, 77.1490556)",Ready-to-Eat Meals,61
+226,Chips,2024-09-11,51,59.56,24 seven,"(28.6971053, 77.1558191)",Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Wraps,92
+227,Pickles,2025-02-03,78,95.65,Bansal store,"(28.7044444, 77.1551843)",Goyal super store,"(29.028907, 77.0753786)",Canned Soup,74
+228,Cereal,2024-10-16,19,40.17,Safal,"(28.6806383, 77.3081745)",Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Pizza,27
+229,Ready-to-Eat Meals,2025-03-21,92,41.59,Safal,"(28.6806383, 77.3081745)",Bansal store,"(28.7044444, 77.1551843)",Sushi,100
+230,Sauce,2025-05-04,51,88.77,Ram Bhadur shop,"(28.9984401, 77.0258391)",Ruchi food store,"(28.8293393, 77.5754803)",Biscuits,23
+231,Salad,2024-09-27,76,80.91,Safal,"(28.6806383, 77.3081745)",Stop and shop,"(28.4031362, 77.0609294)",Pizza,85
+232,Biscuits,2024-07-27,22,83.66,Mayara grocery store,"(28.6311043, 76.9668264)",Bansal store,"(28.7044444, 77.1551843)",Chocolate,7
+233,Cereal,2025-06-02,16,70.17,SS mart,"(28.4047882, 76.9622017)",Fresh signature,"(28.7031926, 77.2657242)",Biscuits,91
+234,Instant Noodles,2025-05-29,20,14.68,Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Raj mandir hyper market,"(28.7026332, 77.1490556)",Burgers,33
+235,Burgers,2024-10-13,33,17.29,Goyal super store,"(29.028907, 77.0753786)",24 seven,"(28.6971053, 77.1558191)",Cookies,70
+236,Tacos,2024-08-04,99,32.41,Mayara grocery store,"(28.6311043, 76.9668264)",Modern bazar,"(28.5632375, 77.2716569)",Instant Noodles,31
+237,Wraps,2024-10-14,99,64.91,SS mart,"(28.4047882, 76.9622017)",Fresh signature,"(28.7031926, 77.2657242)",Canned Soup,57
+238,Pasta,2024-07-31,88,34.62,SS mart,"(28.4047882, 76.9622017)",SS mart,"(28.4047882, 76.9622017)",Pickles,63
+239,Burgers,2024-08-02,61,17.54,Bansal store,"(28.7044444, 77.1551843)",Raj mandir hyper market,"(28.7026332, 77.1490556)",Chocolate,25
+240,Sushi,2024-10-24,46,77.52,Goyal super store,"(29.028907, 77.0753786)",Shree Sham store,"(28.6076656, 76.9833979)",Pasta,73
+241,Pickles,2024-10-02,36,98.76,Singh Grocery store,"(28.460444, 77.0359367)",Fresh signature,"(28.7031926, 77.2657242)",Energy Bars,67
+242,Burgers,2024-10-09,14,62.89,Safal,"(28.6806383, 77.3081745)",Chauhan General store,"(28.9239329, 77.0997257)",Wraps,20
+243,Instant Noodles,2025-06-16,6,65.92,24 seven,"(28.6971053, 77.1558191)",Goyal super store,"(29.028907, 77.0753786)",Tacos,64
+244,Hot Dog,2024-08-07,45,13.93,The daily mart,"(28.4537472, 77.3131505)",Fresh signature,"(28.7031926, 77.2657242)",Tacos,8
+245,Biscuits,2024-12-22,45,46.59,Chauhan General store,"(28.9239329, 77.0997257)",Safal,"(28.6806383, 77.3081745)",Pickles,58
+246,Cookies,2025-01-10,7,45.23,Goyal super store,"(29.028907, 77.0753786)",Goyal super store,"(29.028907, 77.0753786)",Cookies,42
+247,Hot Dog,2025-03-22,41,36.96,Bansal store,"(28.7044444, 77.1551843)",Safal,"(28.6806383, 77.3081745)",Cookies,60
+248,Energy Bars,2025-05-14,63,73.43,Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Mayara grocery store,"(28.6311043, 76.9668264)",Cookies,24
+249,Burgers,2024-10-28,91,14.47,Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Bansal store,"(28.7044444, 77.1551843)",Wraps,68
+250,Chips,2024-09-23,26,66.21,SS mart,"(28.4047882, 76.9622017)",D Mart,"(28.5948343, 77.4334929)",Salad,21
+251,Cookies,2024-10-17,31,32.46,24 seven,"(28.6971053, 77.1558191)",Safal,"(28.6806383, 77.3081745)",Wraps,70
+252,Wraps,2025-01-20,99,77.79,SS mart,"(28.4047882, 76.9622017)",Goyal super store,"(29.028907, 77.0753786)",Tacos,10
+253,Cereal,2025-03-24,41,36.95,The daily mart,"(28.4537472, 77.3131505)",Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Hot Dog,100
+254,Hot Dog,2024-08-25,35,23.5,Mayara grocery store,"(28.6311043, 76.9668264)",Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Biscuits,48
+255,Canned Soup,2025-02-22,12,13.59,Mayara grocery store,"(28.6311043, 76.9668264)",Modern bazar,"(28.5632375, 77.2716569)",Hot Dog,93
+256,Pasta,2025-02-21,42,49.89,Mayara grocery store,"(28.6311043, 76.9668264)",Raj mandir hyper market,"(28.7026332, 77.1490556)",Wraps,52
+257,Pizza,2024-11-23,12,86.89,24 seven,"(28.6971053, 77.1558191)",Bansal store,"(28.7044444, 77.1551843)",Energy Bars,92
+258,Salad,2024-07-15,41,24.19,SS mart,"(28.4047882, 76.9622017)",Shree Sham store,"(28.6076656, 76.9833979)",Sandwich,24
+259,Chips,2024-09-19,85,52.93,Goyal super store,"(29.028907, 77.0753786)",Chauhan General store,"(28.9239329, 77.0997257)",Sandwich,39
+260,Ready-to-Eat Meals,2024-10-23,58,28.21,Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",The daily mart,"(28.4537472, 77.3131505)",Pasta,67
+261,Pickles,2025-06-03,68,78.64,Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Mayara grocery store,"(28.6311043, 76.9668264)",Sauce,42
+262,Salad,2024-06-24,35,52.7,Ram Bhadur shop,"(28.9984401, 77.0258391)",Raj mandir hyper market,"(28.7026332, 77.1490556)",Biscuits,98
+263,Energy Bars,2024-07-26,50,32.7,The daily mart,"(28.4537472, 77.3131505)",24 seven,"(28.6971053, 77.1558191)",Cookies,35
+264,Pizza,2025-01-17,49,34.37,Raj mandir hyper market,"(28.7026332, 77.1490556)",Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Pasta,95
+265,Sushi,2024-08-09,82,25.2,Gulshan store,"(28.6175188, 77.2999268)",SS mart,"(28.4047882, 76.9622017)",Energy Bars,21
+266,Sauce,2024-08-06,21,20.26,Stop and shop,"(28.4031362, 77.0609294)",Singh Grocery store,"(28.460444, 77.0359367)",Cookies,91
+267,Sauce,2024-11-26,20,95.9,Bansal store,"(28.7044444, 77.1551843)",D Mart,"(28.5948343, 77.4334929)",Energy Bars,91
+268,Tacos,2024-12-22,42,43.82,Modern bazar,"(28.5632375, 77.2716569)",Raj mandir hyper market,"(28.7026332, 77.1490556)",Burgers,20
+269,Hot Dog,2024-10-22,15,44.48,Bansal store,"(28.7044444, 77.1551843)",Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Canned Soup,53
+270,Tacos,2025-02-11,15,19.62,Chauhan General store,"(28.9239329, 77.0997257)",SS mart,"(28.4047882, 76.9622017)",Chocolate,96
+271,Burgers,2025-01-27,29,40.34,Goyal super store,"(29.028907, 77.0753786)",D Mart,"(28.5948343, 77.4334929)",Ready-to-Eat Meals,14
+272,Ready-to-Eat Meals,2025-01-24,85,41.91,The daily mart,"(28.4537472, 77.3131505)",24 seven,"(28.6971053, 77.1558191)",Hot Dog,72
+273,Instant Noodles,2024-09-22,13,16.74,Mayara grocery store,"(28.6311043, 76.9668264)",Modern bazar,"(28.5632375, 77.2716569)",Sushi,61
+274,Cereal,2025-01-02,30,46.7,Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",D Mart,"(28.5948343, 77.4334929)",Cereal,91
+275,Hot Dog,2024-11-22,15,66.04,Stop and shop,"(28.4031362, 77.0609294)",Stop and shop,"(28.4031362, 77.0609294)",Ready-to-Eat Meals,18
+276,Biscuits,2025-06-14,94,23.23,Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Pasta,25
+277,Burgers,2025-06-10,24,41.03,Modern bazar,"(28.5632375, 77.2716569)",Ram Bhadur shop,"(28.9984401, 77.0258391)",Canned Soup,28
+278,Instant Noodles,2024-07-16,53,34.43,SS mart,"(28.4047882, 76.9622017)",The daily mart,"(28.4537472, 77.3131505)",Energy Bars,82
+279,Sandwich,2024-09-05,22,59.75,The daily mart,"(28.4537472, 77.3131505)",Gulshan store,"(28.6175188, 77.2999268)",Chocolate,86
+280,Sushi,2025-05-10,85,54.96,Bansal store,"(28.7044444, 77.1551843)",Goyal super store,"(29.028907, 77.0753786)",Ready-to-Eat Meals,25
+281,Energy Bars,2025-01-12,50,42.03,Chauhan General store,"(28.9239329, 77.0997257)",Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Pasta,98
+282,Biscuits,2024-11-07,52,50.96,The daily mart,"(28.4537472, 77.3131505)",Bansal store,"(28.7044444, 77.1551843)",Biscuits,73
+283,Cereal,2025-04-09,55,55.98,Gulshan store,"(28.6175188, 77.2999268)",The daily mart,"(28.4537472, 77.3131505)",Sauce,44
+284,Canned Soup,2025-04-25,64,19.26,Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Singh Grocery store,"(28.460444, 77.0359367)",Salad,81
+285,Cereal,2025-04-06,96,45.39,Safal,"(28.6806383, 77.3081745)",Safal,"(28.6806383, 77.3081745)",Salad,45
+286,Cereal,2025-06-12,88,27.75,Fresh signature,"(28.7031926, 77.2657242)",Safal,"(28.6806383, 77.3081745)",Pickles,48
+287,Hot Dog,2024-07-02,36,29.15,Modern bazar,"(28.5632375, 77.2716569)",Bansal store,"(28.7044444, 77.1551843)",Sandwich,20
+288,Chips,2025-02-14,30,22.79,Safal,"(28.6806383, 77.3081745)",Modern bazar,"(28.5632375, 77.2716569)",Biscuits,16
+289,Chips,2025-06-04,80,76.96,Raj mandir hyper market,"(28.7026332, 77.1490556)",SS mart,"(28.4047882, 76.9622017)",Chocolate,28
+290,Pasta,2025-06-13,86,74.56,Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Gulshan store,"(28.6175188, 77.2999268)",Sauce,2
+291,Ready-to-Eat Meals,2025-02-18,73,97.19,D Mart,"(28.5948343, 77.4334929)",Ram Bhadur shop,"(28.9984401, 77.0258391)",Chocolate,84
+292,Salad,2025-01-17,11,56.46,Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",24 seven,"(28.6971053, 77.1558191)",Sandwich,84
+293,Biscuits,2024-07-14,10,59.96,Fresh signature,"(28.7031926, 77.2657242)",The daily mart,"(28.4537472, 77.3131505)",Pizza,95
+294,Sauce,2025-03-23,95,68.05,Safal,"(28.6806383, 77.3081745)",Gulshan store,"(28.6175188, 77.2999268)",Cookies,63
+295,Burgers,2024-11-15,36,45.11,Ram Bhadur shop,"(28.9984401, 77.0258391)",Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Sauce,88
+296,Sushi,2024-11-17,98,47.27,Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Chauhan General store,"(28.9239329, 77.0997257)",Sandwich,11
+297,Salad,2025-02-08,62,17.0,Ram Bhadur shop,"(28.9984401, 77.0258391)",Stop and shop,"(28.4031362, 77.0609294)",Tacos,66
+298,Cereal,2025-01-11,98,75.9,Stop and shop,"(28.4031362, 77.0609294)",Mayara grocery store,"(28.6311043, 76.9668264)",Sauce,3
+299,Biscuits,2025-02-12,17,43.0,Ram Bhadur shop,"(28.9984401, 77.0258391)",Gulshan store,"(28.6175188, 77.2999268)",Chocolate,25
+300,Cereal,2025-03-17,59,11.96,The daily mart,"(28.4537472, 77.3131505)",Fresh signature,"(28.7031926, 77.2657242)",Salad,91
+301,Salad,2024-08-15,43,21.59,Stop and shop,"(28.4031362, 77.0609294)",SS mart,"(28.4047882, 76.9622017)",Sushi,60
+302,Hot Dog,2025-01-11,5,92.04,Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",The daily mart,"(28.4537472, 77.3131505)",Hot Dog,97
+303,Cookies,2025-03-16,10,98.07,SS mart,"(28.4047882, 76.9622017)",Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Burgers,26
+304,Cookies,2024-09-23,8,82.61,Ruchi food store,"(28.8293393, 77.5754803)",Gulshan store,"(28.6175188, 77.2999268)",Energy Bars,84
+305,Wraps,2024-12-13,67,99.5,D Mart,"(28.5948343, 77.4334929)",Chauhan General store,"(28.9239329, 77.0997257)",Ready-to-Eat Meals,31
+306,Cookies,2024-12-05,9,47.54,Shree Sham store,"(28.6076656, 76.9833979)",Stop and shop,"(28.4031362, 77.0609294)",Wraps,47
+307,Tacos,2025-02-26,43,88.41,Gulshan store,"(28.6175188, 77.2999268)",Gulshan store,"(28.6175188, 77.2999268)",Hot Dog,91
+308,Biscuits,2025-01-26,24,65.09,Gulshan store,"(28.6175188, 77.2999268)",Fresh signature,"(28.7031926, 77.2657242)",Biscuits,87
+309,Chips,2024-10-22,29,65.06,Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Goyal super store,"(29.028907, 77.0753786)",Hot Dog,48
+310,Sandwich,2024-07-29,15,51.07,Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",The daily mart,"(28.4537472, 77.3131505)",Cereal,96
+311,Sushi,2024-07-15,42,68.74,Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",D Mart,"(28.5948343, 77.4334929)",Chips,95
+312,Wraps,2025-05-27,44,13.59,Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Raj mandir hyper market,"(28.7026332, 77.1490556)",Canned Soup,67
+313,Pasta,2025-06-10,33,79.69,24 seven,"(28.6971053, 77.1558191)",Raj mandir hyper market,"(28.7026332, 77.1490556)",Wraps,45
+314,Cereal,2024-10-11,49,53.57,Gulshan store,"(28.6175188, 77.2999268)",Stop and shop,"(28.4031362, 77.0609294)",Hot Dog,63
+315,Wraps,2025-05-07,77,79.18,Singh Grocery store,"(28.460444, 77.0359367)",Stop and shop,"(28.4031362, 77.0609294)",Chocolate,59
+316,Cereal,2024-07-14,2,11.14,Chauhan General store,"(28.9239329, 77.0997257)",Bansal store,"(28.7044444, 77.1551843)",Canned Soup,11
+317,Burgers,2024-09-01,66,79.33,Stop and shop,"(28.4031362, 77.0609294)",Stop and shop,"(28.4031362, 77.0609294)",Canned Soup,14
+318,Sushi,2024-09-11,50,51.67,SS mart,"(28.4047882, 76.9622017)",Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Chocolate,93
+319,Energy Bars,2024-07-22,29,73.21,24 seven,"(28.6971053, 77.1558191)",Raj mandir hyper market,"(28.7026332, 77.1490556)",Biscuits,96
+320,Pickles,2024-07-26,40,80.16,Safal,"(28.6806383, 77.3081745)",D Mart,"(28.5948343, 77.4334929)",Pizza,29
+321,Cereal,2024-11-25,49,13.06,Shree Sham store,"(28.6076656, 76.9833979)",Goyal super store,"(29.028907, 77.0753786)",Pickles,14
+322,Cereal,2024-11-24,87,86.69,Safal,"(28.6806383, 77.3081745)",Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Ready-to-Eat Meals,20
+323,Sandwich,2024-12-11,67,10.78,Stop and shop,"(28.4031362, 77.0609294)",Mayara grocery store,"(28.6311043, 76.9668264)",Ready-to-Eat Meals,33
+324,Tacos,2025-05-24,36,15.07,Shree Sham store,"(28.6076656, 76.9833979)",Fresh signature,"(28.7031926, 77.2657242)",Sauce,86
+325,Instant Noodles,2024-11-15,51,41.03,Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Stop and shop,"(28.4031362, 77.0609294)",Ready-to-Eat Meals,45
+326,Sushi,2025-02-04,40,61.01,D Mart,"(28.5948343, 77.4334929)",Mayara grocery store,"(28.6311043, 76.9668264)",Hot Dog,21
+327,Wraps,2024-12-18,80,22.96,D Mart,"(28.5948343, 77.4334929)",Shree Sham store,"(28.6076656, 76.9833979)",Ready-to-Eat Meals,86
+328,Cookies,2025-01-21,19,75.73,Fresh signature,"(28.7031926, 77.2657242)",Stop and shop,"(28.4031362, 77.0609294)",Burgers,5
+329,Wraps,2024-08-02,8,70.54,Stop and shop,"(28.4031362, 77.0609294)",Ruchi food store,"(28.8293393, 77.5754803)",Instant Noodles,28
+330,Wraps,2024-10-04,56,29.81,Ruchi food store,"(28.8293393, 77.5754803)",Fresh signature,"(28.7031926, 77.2657242)",Ready-to-Eat Meals,70
+331,Cookies,2024-12-18,3,71.64,SS mart,"(28.4047882, 76.9622017)",D Mart,"(28.5948343, 77.4334929)",Pasta,38
+332,Ready-to-Eat Meals,2025-01-01,30,80.65,Chauhan General store,"(28.9239329, 77.0997257)",Goyal super store,"(29.028907, 77.0753786)",Tacos,81
+333,Cereal,2025-02-22,42,19.72,The daily mart,"(28.4537472, 77.3131505)",Mayara grocery store,"(28.6311043, 76.9668264)",Energy Bars,24
+334,Canned Soup,2025-04-22,45,20.03,Goyal super store,"(29.028907, 77.0753786)",Chauhan General store,"(28.9239329, 77.0997257)",Instant Noodles,92
+335,Pasta,2024-07-31,69,99.22,Stop and shop,"(28.4031362, 77.0609294)",Goyal super store,"(29.028907, 77.0753786)",Pizza,70
+336,Energy Bars,2024-11-04,4,90.38,Bansal store,"(28.7044444, 77.1551843)",Goyal super store,"(29.028907, 77.0753786)",Sandwich,6
+337,Ready-to-Eat Meals,2025-05-15,42,42.66,Goyal super store,"(29.028907, 77.0753786)",Ruchi food store,"(28.8293393, 77.5754803)",Salad,42
+338,Canned Soup,2024-06-28,85,85.03,Gulshan store,"(28.6175188, 77.2999268)",Goyal super store,"(29.028907, 77.0753786)",Hot Dog,60
+339,Sandwich,2024-09-02,98,44.25,24 seven,"(28.6971053, 77.1558191)",Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Burgers,21
+340,Instant Noodles,2024-08-17,6,78.84,D Mart,"(28.5948343, 77.4334929)",SS mart,"(28.4047882, 76.9622017)",Sushi,27
+341,Burgers,2024-08-14,92,77.86,Raj mandir hyper market,"(28.7026332, 77.1490556)",24 seven,"(28.6971053, 77.1558191)",Pasta,40
+342,Pizza,2024-12-11,70,56.96,Chauhan General store,"(28.9239329, 77.0997257)",Fresh signature,"(28.7031926, 77.2657242)",Wraps,86
+343,Sushi,2024-07-16,27,55.81,Goyal super store,"(29.028907, 77.0753786)",Mayara grocery store,"(28.6311043, 76.9668264)",Salad,81
+344,Pasta,2025-05-23,81,46.99,Bansal store,"(28.7044444, 77.1551843)",Ram Bhadur shop,"(28.9984401, 77.0258391)",Salad,6
+345,Burgers,2025-01-21,14,80.67,Chauhan General store,"(28.9239329, 77.0997257)",24 seven,"(28.6971053, 77.1558191)",Chocolate,36
+346,Chocolate,2024-11-02,51,36.53,SS mart,"(28.4047882, 76.9622017)",Safal,"(28.6806383, 77.3081745)",Cookies,96
+347,Tacos,2024-11-10,4,60.18,Bansal store,"(28.7044444, 77.1551843)",Modern bazar,"(28.5632375, 77.2716569)",Pickles,74
+348,Chips,2024-09-26,83,85.01,Goyal super store,"(29.028907, 77.0753786)",Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Chips,33
+349,Ready-to-Eat Meals,2024-12-01,85,89.58,Modern bazar,"(28.5632375, 77.2716569)",Goyal super store,"(29.028907, 77.0753786)",Energy Bars,87
+350,Pickles,2024-10-12,8,68.01,Ruchi food store,"(28.8293393, 77.5754803)",Ram Bhadur shop,"(28.9984401, 77.0258391)",Instant Noodles,3
+351,Burgers,2025-05-03,76,88.49,Mayara grocery store,"(28.6311043, 76.9668264)",Raj mandir hyper market,"(28.7026332, 77.1490556)",Sauce,21
+352,Sandwich,2025-01-07,19,77.46,Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",D Mart,"(28.5948343, 77.4334929)",Cereal,61
+353,Pickles,2025-01-12,10,36.76,Goyal super store,"(29.028907, 77.0753786)",24 seven,"(28.6971053, 77.1558191)",Energy Bars,23
+354,Ready-to-Eat Meals,2025-04-14,78,70.43,Fresh signature,"(28.7031926, 77.2657242)",Ram Bhadur shop,"(28.9984401, 77.0258391)",Energy Bars,61
+355,Pickles,2024-07-11,81,90.32,Gulshan store,"(28.6175188, 77.2999268)",Bansal store,"(28.7044444, 77.1551843)",Biscuits,4
+356,Chips,2024-12-29,13,35.03,24 seven,"(28.6971053, 77.1558191)",Shree Sham store,"(28.6076656, 76.9833979)",Pickles,34
+357,Pickles,2025-05-18,58,86.78,24 seven,"(28.6971053, 77.1558191)",D Mart,"(28.5948343, 77.4334929)",Instant Noodles,96
+358,Sandwich,2025-01-28,64,66.54,Gulshan store,"(28.6175188, 77.2999268)",Singh Grocery store,"(28.460444, 77.0359367)",Canned Soup,60
+359,Wraps,2024-10-10,81,91.54,Mayara grocery store,"(28.6311043, 76.9668264)",SS mart,"(28.4047882, 76.9622017)",Ready-to-Eat Meals,22
+360,Biscuits,2024-06-22,34,82.51,Modern bazar,"(28.5632375, 77.2716569)",Modern bazar,"(28.5632375, 77.2716569)",Tacos,43
+361,Hot Dog,2024-07-02,81,38.79,Safal,"(28.6806383, 77.3081745)",24 seven,"(28.6971053, 77.1558191)",Chips,58
+362,Cookies,2024-12-02,84,75.91,Modern bazar,"(28.5632375, 77.2716569)",Ruchi food store,"(28.8293393, 77.5754803)",Canned Soup,91
+363,Instant Noodles,2024-07-17,40,88.25,Safal,"(28.6806383, 77.3081745)",Singh Grocery store,"(28.460444, 77.0359367)",Pasta,39
+364,Tacos,2024-10-21,37,66.28,Ruchi food store,"(28.8293393, 77.5754803)",Mayara grocery store,"(28.6311043, 76.9668264)",Chocolate,65
+365,Sauce,2025-02-09,11,57.6,Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",SS mart,"(28.4047882, 76.9622017)",Wraps,59
+366,Pasta,2024-09-29,91,61.64,Singh Grocery store,"(28.460444, 77.0359367)",D Mart,"(28.5948343, 77.4334929)",Cookies,43
+367,Sushi,2024-08-12,73,78.02,Ruchi food store,"(28.8293393, 77.5754803)",Stop and shop,"(28.4031362, 77.0609294)",Instant Noodles,64
+368,Ready-to-Eat Meals,2025-06-16,24,83.99,Shree Sham store,"(28.6076656, 76.9833979)",Bansal store,"(28.7044444, 77.1551843)",Tacos,2
+369,Sandwich,2024-11-10,22,61.15,Ruchi food store,"(28.8293393, 77.5754803)",Goyal super store,"(29.028907, 77.0753786)",Cookies,43
+370,Instant Noodles,2025-06-09,68,29.25,Goyal super store,"(29.028907, 77.0753786)",Gulshan store,"(28.6175188, 77.2999268)",Ready-to-Eat Meals,66
+371,Chocolate,2024-10-29,48,68.51,The daily mart,"(28.4537472, 77.3131505)",The daily mart,"(28.4537472, 77.3131505)",Pasta,35
+372,Chips,2025-02-14,80,51.86,Ram Bhadur shop,"(28.9984401, 77.0258391)",Ruchi food store,"(28.8293393, 77.5754803)",Chips,26
+373,Sushi,2025-02-21,37,63.37,Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",D Mart,"(28.5948343, 77.4334929)",Energy Bars,71
+374,Chocolate,2025-03-17,43,68.98,Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Sandwich,77
+375,Ready-to-Eat Meals,2025-05-18,77,29.79,D Mart,"(28.5948343, 77.4334929)",The daily mart,"(28.4537472, 77.3131505)",Pickles,88
+376,Chips,2025-01-02,78,56.37,Shree Sham store,"(28.6076656, 76.9833979)",Stop and shop,"(28.4031362, 77.0609294)",Salad,12
+377,Chocolate,2025-04-23,11,47.47,Gulshan store,"(28.6175188, 77.2999268)",Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Biscuits,43
+378,Ready-to-Eat Meals,2024-08-19,15,68.16,Shree Sham store,"(28.6076656, 76.9833979)",Stop and shop,"(28.4031362, 77.0609294)",Ready-to-Eat Meals,99
+379,Instant Noodles,2024-07-07,43,83.13,24 seven,"(28.6971053, 77.1558191)",24 seven,"(28.6971053, 77.1558191)",Biscuits,29
+380,Burgers,2025-01-19,84,70.17,Chauhan General store,"(28.9239329, 77.0997257)",The daily mart,"(28.4537472, 77.3131505)",Cereal,68
+381,Tacos,2024-07-27,22,18.13,24 seven,"(28.6971053, 77.1558191)",Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Cookies,97
+382,Sushi,2025-05-03,72,93.82,SS mart,"(28.4047882, 76.9622017)",Raj mandir hyper market,"(28.7026332, 77.1490556)",Pasta,38
+383,Chips,2024-12-29,19,79.91,Chauhan General store,"(28.9239329, 77.0997257)",Goyal super store,"(29.028907, 77.0753786)",Tacos,1
+384,Sandwich,2025-01-18,6,78.96,Stop and shop,"(28.4031362, 77.0609294)",Modern bazar,"(28.5632375, 77.2716569)",Wraps,82
+385,Hot Dog,2024-11-12,27,42.12,SS mart,"(28.4047882, 76.9622017)",Singh Grocery store,"(28.460444, 77.0359367)",Hot Dog,74
+386,Ready-to-Eat Meals,2024-07-15,53,40.77,The daily mart,"(28.4537472, 77.3131505)",Chauhan General store,"(28.9239329, 77.0997257)",Sushi,48
+387,Wraps,2025-01-22,29,93.35,Ram Bhadur shop,"(28.9984401, 77.0258391)",Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Canned Soup,67
+388,Instant Noodles,2024-11-10,48,66.93,Safal,"(28.6806383, 77.3081745)",Bansal store,"(28.7044444, 77.1551843)",Ready-to-Eat Meals,17
+389,Burgers,2024-08-09,3,60.29,Singh Grocery store,"(28.460444, 77.0359367)",Chauhan General store,"(28.9239329, 77.0997257)",Pasta,99
+390,Sandwich,2025-03-13,41,93.84,D Mart,"(28.5948343, 77.4334929)",Mayara grocery store,"(28.6311043, 76.9668264)",Sauce,89
+391,Energy Bars,2025-01-21,42,14.74,Raj mandir hyper market,"(28.7026332, 77.1490556)",Safal,"(28.6806383, 77.3081745)",Instant Noodles,63
+392,Sauce,2025-05-05,1,75.6,Modern bazar,"(28.5632375, 77.2716569)",Goyal super store,"(29.028907, 77.0753786)",Sushi,47
+393,Sushi,2024-11-24,31,39.2,Singh Grocery store,"(28.460444, 77.0359367)",Ruchi food store,"(28.8293393, 77.5754803)",Cereal,59
+394,Pickles,2024-12-08,57,24.38,Gulshan store,"(28.6175188, 77.2999268)",Mayara grocery store,"(28.6311043, 76.9668264)",Pizza,68
+395,Wraps,2025-03-13,99,53.02,Chauhan General store,"(28.9239329, 77.0997257)",Singh Grocery store,"(28.460444, 77.0359367)",Pickles,98
+396,Pasta,2024-07-02,15,56.98,Raj mandir hyper market,"(28.7026332, 77.1490556)",Mayara grocery store,"(28.6311043, 76.9668264)",Instant Noodles,6
+397,Sushi,2024-11-15,22,30.33,Goyal super store,"(29.028907, 77.0753786)",Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Energy Bars,80
+398,Canned Soup,2024-12-16,23,83.12,Fresh signature,"(28.7031926, 77.2657242)",Gulshan store,"(28.6175188, 77.2999268)",Pickles,91
+399,Wraps,2025-03-17,61,96.69,Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Ram Bhadur shop,"(28.9984401, 77.0258391)",Pizza,94
+400,Chocolate,2024-11-19,35,94.85,Ram Bhadur shop,"(28.9984401, 77.0258391)",Safal,"(28.6806383, 77.3081745)",Sushi,10
+401,Canned Soup,2025-06-04,18,34.73,Raj mandir hyper market,"(28.7026332, 77.1490556)",24 seven,"(28.6971053, 77.1558191)",Sandwich,26
+402,Chips,2024-10-10,47,30.44,Ruchi food store,"(28.8293393, 77.5754803)",Raj mandir hyper market,"(28.7026332, 77.1490556)",Tacos,78
+403,Sauce,2025-01-03,12,76.26,Chauhan General store,"(28.9239329, 77.0997257)",Chauhan General store,"(28.9239329, 77.0997257)",Hot Dog,4
+404,Burgers,2025-04-14,37,82.69,Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Instant Noodles,21
+405,Sushi,2025-03-25,50,81.86,Chauhan General store,"(28.9239329, 77.0997257)",Singh Grocery store,"(28.460444, 77.0359367)",Sandwich,21
+406,Hot Dog,2025-03-04,45,39.53,Mayara grocery store,"(28.6311043, 76.9668264)",Singh Grocery store,"(28.460444, 77.0359367)",Instant Noodles,5
+407,Hot Dog,2025-01-05,28,77.6,Modern bazar,"(28.5632375, 77.2716569)",Raj mandir hyper market,"(28.7026332, 77.1490556)",Sauce,96
+408,Sushi,2025-01-05,98,13.19,Bansal store,"(28.7044444, 77.1551843)",Ram Bhadur shop,"(28.9984401, 77.0258391)",Pickles,52
+409,Energy Bars,2024-07-06,92,82.41,The daily mart,"(28.4537472, 77.3131505)",The daily mart,"(28.4537472, 77.3131505)",Biscuits,77
+410,Pasta,2024-11-05,16,64.98,Modern bazar,"(28.5632375, 77.2716569)",Goyal super store,"(29.028907, 77.0753786)",Pasta,52
+411,Hot Dog,2025-01-22,39,66.92,Fresh signature,"(28.7031926, 77.2657242)",Raj mandir hyper market,"(28.7026332, 77.1490556)",Energy Bars,14
+412,Chips,2024-10-01,56,75.03,Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Fresh signature,"(28.7031926, 77.2657242)",Cookies,6
+413,Tacos,2025-05-16,75,36.91,Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Chauhan General store,"(28.9239329, 77.0997257)",Ready-to-Eat Meals,26
+414,Energy Bars,2024-09-07,98,10.22,Fresh signature,"(28.7031926, 77.2657242)",Stop and shop,"(28.4031362, 77.0609294)",Salad,4
+415,Sauce,2024-12-11,69,68.72,Singh Grocery store,"(28.460444, 77.0359367)",Raj mandir hyper market,"(28.7026332, 77.1490556)",Pizza,60
+416,Sauce,2025-04-15,27,42.03,Ram Bhadur shop,"(28.9984401, 77.0258391)",Ram Bhadur shop,"(28.9984401, 77.0258391)",Tacos,47
+417,Energy Bars,2025-05-18,53,66.14,Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Gulshan store,"(28.6175188, 77.2999268)",Energy Bars,28
+418,Chocolate,2025-03-10,4,50.88,Stop and shop,"(28.4031362, 77.0609294)",Ram Bhadur shop,"(28.9984401, 77.0258391)",Sushi,54
+419,Wraps,2025-03-17,6,53.83,SS mart,"(28.4047882, 76.9622017)",24 seven,"(28.6971053, 77.1558191)",Salad,52
+420,Salad,2024-08-23,86,89.93,Bansal store,"(28.7044444, 77.1551843)",Mayara grocery store,"(28.6311043, 76.9668264)",Cereal,24
+421,Energy Bars,2025-06-01,60,14.31,The daily mart,"(28.4537472, 77.3131505)",The daily mart,"(28.4537472, 77.3131505)",Ready-to-Eat Meals,21
+422,Cereal,2025-02-27,91,11.8,Ram Bhadur shop,"(28.9984401, 77.0258391)",D Mart,"(28.5948343, 77.4334929)",Biscuits,99
+423,Pasta,2024-11-07,5,40.03,24 seven,"(28.6971053, 77.1558191)",24 seven,"(28.6971053, 77.1558191)",Chips,76
+424,Ready-to-Eat Meals,2025-02-09,55,83.44,Singh Grocery store,"(28.460444, 77.0359367)",SS mart,"(28.4047882, 76.9622017)",Wraps,74
+425,Energy Bars,2024-12-23,78,76.74,Ram Bhadur shop,"(28.9984401, 77.0258391)",Ram Bhadur shop,"(28.9984401, 77.0258391)",Wraps,13
+426,Pizza,2025-05-18,30,51.38,Bansal store,"(28.7044444, 77.1551843)",Mayara grocery store,"(28.6311043, 76.9668264)",Sandwich,77
+427,Chips,2025-03-09,6,73.24,Modern bazar,"(28.5632375, 77.2716569)",Chauhan General store,"(28.9239329, 77.0997257)",Tacos,89
+428,Cereal,2024-12-20,13,86.4,Ruchi food store,"(28.8293393, 77.5754803)",SS mart,"(28.4047882, 76.9622017)",Biscuits,7
+429,Chips,2025-01-15,100,18.89,Raj mandir hyper market,"(28.7026332, 77.1490556)",Shree Sham store,"(28.6076656, 76.9833979)",Energy Bars,93
+430,Tacos,2024-10-16,19,53.99,Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",D Mart,"(28.5948343, 77.4334929)",Biscuits,26
+431,Salad,2024-10-05,32,24.58,Modern bazar,"(28.5632375, 77.2716569)",Bansal store,"(28.7044444, 77.1551843)",Canned Soup,26
+432,Sauce,2024-09-08,3,33.59,Shree Sham store,"(28.6076656, 76.9833979)",SS mart,"(28.4047882, 76.9622017)",Cereal,6
+433,Pickles,2025-04-20,11,90.38,Ram Bhadur shop,"(28.9984401, 77.0258391)",Modern bazar,"(28.5632375, 77.2716569)",Instant Noodles,2
+434,Biscuits,2024-08-16,42,42.25,D Mart,"(28.5948343, 77.4334929)",Fresh signature,"(28.7031926, 77.2657242)",Pickles,46
+435,Hot Dog,2025-03-15,89,87.27,Raj mandir hyper market,"(28.7026332, 77.1490556)",The daily mart,"(28.4537472, 77.3131505)",Canned Soup,84
+436,Chips,2025-02-18,74,87.0,Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Safal,"(28.6806383, 77.3081745)",Chocolate,36
+437,Pickles,2024-06-28,95,18.38,Safal,"(28.6806383, 77.3081745)",The daily mart,"(28.4537472, 77.3131505)",Chips,20
+438,Energy Bars,2025-02-24,27,51.74,Safal,"(28.6806383, 77.3081745)",Raj mandir hyper market,"(28.7026332, 77.1490556)",Chocolate,65
+439,Cookies,2024-08-13,26,55.94,Gulshan store,"(28.6175188, 77.2999268)",Ram Bhadur shop,"(28.9984401, 77.0258391)",Burgers,80
+440,Sushi,2025-04-18,35,73.1,The daily mart,"(28.4537472, 77.3131505)",Mayara grocery store,"(28.6311043, 76.9668264)",Pickles,24
+441,Cookies,2024-12-04,51,30.09,Ruchi food store,"(28.8293393, 77.5754803)",Shree Sham store,"(28.6076656, 76.9833979)",Chips,63
+442,Ready-to-Eat Meals,2025-06-01,83,76.72,SS mart,"(28.4047882, 76.9622017)",Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Pizza,77
+443,Cookies,2024-08-25,91,40.98,Ram Bhadur shop,"(28.9984401, 77.0258391)",Bansal store,"(28.7044444, 77.1551843)",Pasta,11
+444,Sandwich,2025-02-02,60,92.72,Modern bazar,"(28.5632375, 77.2716569)",Stop and shop,"(28.4031362, 77.0609294)",Pizza,62
+445,Tacos,2025-06-15,64,80.47,Singh Grocery store,"(28.460444, 77.0359367)",Modern bazar,"(28.5632375, 77.2716569)",Burgers,63
+446,Biscuits,2024-12-05,98,55.23,D Mart,"(28.5948343, 77.4334929)",Shree Sham store,"(28.6076656, 76.9833979)",Hot Dog,44
+447,Wraps,2025-06-17,49,45.4,Modern bazar,"(28.5632375, 77.2716569)",24 seven,"(28.6971053, 77.1558191)",Ready-to-Eat Meals,13
+448,Pizza,2025-06-01,62,18.99,24 seven,"(28.6971053, 77.1558191)",Mayara grocery store,"(28.6311043, 76.9668264)",Hot Dog,65
+449,Wraps,2025-06-03,76,52.53,Ruchi food store,"(28.8293393, 77.5754803)",Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Instant Noodles,44
+450,Pizza,2025-05-29,30,82.36,Goyal super store,"(29.028907, 77.0753786)",Chauhan General store,"(28.9239329, 77.0997257)",Energy Bars,52
+451,Pickles,2025-04-23,81,84.85,24 seven,"(28.6971053, 77.1558191)",Bansal store,"(28.7044444, 77.1551843)",Cookies,11
+452,Cereal,2025-04-04,91,65.35,Stop and shop,"(28.4031362, 77.0609294)",Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Pasta,45
+453,Biscuits,2024-07-10,42,44.55,Goyal super store,"(29.028907, 77.0753786)",Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Burgers,49
+454,Salad,2025-05-16,62,43.72,Mayara grocery store,"(28.6311043, 76.9668264)",Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Pasta,61
+455,Pickles,2025-01-31,16,83.33,Safal,"(28.6806383, 77.3081745)",Raj mandir hyper market,"(28.7026332, 77.1490556)",Pizza,84
+456,Energy Bars,2025-01-09,51,83.77,Modern bazar,"(28.5632375, 77.2716569)",Raj mandir hyper market,"(28.7026332, 77.1490556)",Pizza,83
+457,Chips,2024-08-11,33,81.09,Raj mandir hyper market,"(28.7026332, 77.1490556)",Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Pasta,93
+458,Hot Dog,2024-08-11,2,79.26,Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Goyal super store,"(29.028907, 77.0753786)",Ready-to-Eat Meals,58
+459,Ready-to-Eat Meals,2024-08-30,60,94.49,Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Singh Grocery store,"(28.460444, 77.0359367)",Wraps,5
+460,Sandwich,2024-11-26,38,55.53,Ram Bhadur shop,"(28.9984401, 77.0258391)",Bansal store,"(28.7044444, 77.1551843)",Pizza,14
+461,Pizza,2024-08-13,6,47.28,Chauhan General store,"(28.9239329, 77.0997257)",Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Wraps,67
+462,Pasta,2025-03-30,84,67.44,Shree Sham store,"(28.6076656, 76.9833979)",Chauhan General store,"(28.9239329, 77.0997257)",Hot Dog,74
+463,Canned Soup,2024-12-07,2,54.04,Chauhan General store,"(28.9239329, 77.0997257)",SS mart,"(28.4047882, 76.9622017)",Sandwich,42
+464,Cookies,2025-04-05,44,97.43,Bansal store,"(28.7044444, 77.1551843)",Ruchi food store,"(28.8293393, 77.5754803)",Chips,100
+465,Salad,2024-10-11,7,54.68,Mayara grocery store,"(28.6311043, 76.9668264)",Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Pasta,100
+466,Cereal,2024-12-01,7,25.38,Fresh signature,"(28.7031926, 77.2657242)",Gulshan store,"(28.6175188, 77.2999268)",Pickles,28
+467,Sauce,2025-03-11,35,39.63,Ram Bhadur shop,"(28.9984401, 77.0258391)",Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Canned Soup,43
+468,Wraps,2024-10-09,16,55.72,Fresh signature,"(28.7031926, 77.2657242)",Mayara grocery store,"(28.6311043, 76.9668264)",Salad,71
+469,Pasta,2024-10-08,71,26.05,Chauhan General store,"(28.9239329, 77.0997257)",Goyal super store,"(29.028907, 77.0753786)",Chocolate,45
+470,Canned Soup,2024-07-16,76,90.03,The daily mart,"(28.4537472, 77.3131505)",24 seven,"(28.6971053, 77.1558191)",Ready-to-Eat Meals,15
+471,Cereal,2024-08-12,8,67.32,Ram Bhadur shop,"(28.9984401, 77.0258391)",Ram Bhadur shop,"(28.9984401, 77.0258391)",Biscuits,30
+472,Chocolate,2025-01-11,31,99.37,Chauhan General store,"(28.9239329, 77.0997257)",Stop and shop,"(28.4031362, 77.0609294)",Pasta,49
+473,Sauce,2024-09-07,32,52.48,Fresh signature,"(28.7031926, 77.2657242)",Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Burgers,55
+474,Pasta,2025-01-19,80,78.16,Gulshan store,"(28.6175188, 77.2999268)",Ruchi food store,"(28.8293393, 77.5754803)",Sushi,74
+475,Sauce,2025-03-28,27,70.88,Bansal store,"(28.7044444, 77.1551843)",Ram Bhadur shop,"(28.9984401, 77.0258391)",Tacos,90
+476,Sushi,2025-01-18,61,37.51,Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Cookies,35
+477,Chocolate,2024-11-25,66,64.83,Shree Sham store,"(28.6076656, 76.9833979)",Stop and shop,"(28.4031362, 77.0609294)",Pizza,95
+478,Cookies,2025-02-13,4,25.38,Mayara grocery store,"(28.6311043, 76.9668264)",24 seven,"(28.6971053, 77.1558191)",Sandwich,92
+479,Ready-to-Eat Meals,2024-07-03,79,66.06,Bansal store,"(28.7044444, 77.1551843)",Modern bazar,"(28.5632375, 77.2716569)",Pasta,60
+480,Biscuits,2024-12-23,11,37.61,The daily mart,"(28.4537472, 77.3131505)",SS mart,"(28.4047882, 76.9622017)",Pickles,83
+481,Chocolate,2025-04-06,80,63.45,Modern bazar,"(28.5632375, 77.2716569)",Mayara grocery store,"(28.6311043, 76.9668264)",Wraps,62
+482,Cookies,2024-07-13,37,81.2,Raj mandir hyper market,"(28.7026332, 77.1490556)",Goyal super store,"(29.028907, 77.0753786)",Wraps,1
+483,Sauce,2024-07-16,53,42.19,Gulshan store,"(28.6175188, 77.2999268)",Fresh signature,"(28.7031926, 77.2657242)",Pickles,51
+484,Sushi,2025-02-23,74,48.65,SS mart,"(28.4047882, 76.9622017)",Ram Bhadur shop,"(28.9984401, 77.0258391)",Burgers,93
+485,Chips,2024-11-06,20,66.88,Ram Bhadur shop,"(28.9984401, 77.0258391)",Shree Sham store,"(28.6076656, 76.9833979)",Energy Bars,41
+486,Chips,2024-12-19,64,81.96,Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Mayara grocery store,"(28.6311043, 76.9668264)",Cereal,53
+487,Tacos,2024-08-12,53,52.46,Ram Bhadur shop,"(28.9984401, 77.0258391)",Modern bazar,"(28.5632375, 77.2716569)",Chocolate,4
+488,Energy Bars,2024-11-03,9,91.49,D Mart,"(28.5948343, 77.4334929)",Raj mandir hyper market,"(28.7026332, 77.1490556)",Salad,4
+489,Wraps,2024-06-28,14,73.53,Goyal super store,"(29.028907, 77.0753786)",Fresh signature,"(28.7031926, 77.2657242)",Pickles,33
+490,Energy Bars,2024-12-27,78,68.82,Safal,"(28.6806383, 77.3081745)",Gulshan store,"(28.6175188, 77.2999268)",Pasta,53
+491,Chocolate,2024-11-15,79,33.83,Fresh signature,"(28.7031926, 77.2657242)",Safal,"(28.6806383, 77.3081745)",Sushi,99
+492,Cereal,2024-06-23,63,86.35,Shree Ram Grocery store guru gram,"(28.513367, 77.0237014)",Gulshan store,"(28.6175188, 77.2999268)",Chocolate,5
+493,Sauce,2024-09-13,21,87.29,Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Singh Grocery store,"(28.460444, 77.0359367)",Wraps,53
+494,Pasta,2024-10-19,34,31.66,SS mart,"(28.4047882, 76.9622017)",Singh Grocery store,"(28.460444, 77.0359367)",Tacos,72
+495,Instant Noodles,2024-09-06,36,35.57,Stop and shop,"(28.4031362, 77.0609294)",D Mart,"(28.5948343, 77.4334929)",Sushi,91
+496,Cereal,2025-03-25,81,40.9,Bansal store,"(28.7044444, 77.1551843)",Shree Ram Grocery store Faridabad,"(28.4052595, 77.304082)",Biscuits,52
+497,Energy Bars,2025-01-26,22,92.74,Singh Grocery store,"(28.460444, 77.0359367)",The daily mart,"(28.4537472, 77.3131505)",Pickles,27
+498,Instant Noodles,2025-02-08,9,37.46,Mayara grocery store,"(28.6311043, 76.9668264)",Safal,"(28.6806383, 77.3081745)",Canned Soup,86
+499,Biscuits,2024-09-14,58,50.27,Mayara grocery store,"(28.6311043, 76.9668264)",The daily mart,"(28.4537472, 77.3131505)",Pasta,80
+500,Tacos,2025-04-21,21,45.95,Bansal store,"(28.7044444, 77.1551843)",The daily mart,"(28.4537472, 77.3131505)",Pizza,31
